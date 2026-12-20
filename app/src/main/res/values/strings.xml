@@ -260,4 +260,44 @@
     <string name="accommodation_delete_in_use">Esta acomodação está em uso em uma prova e não pode ser apagada do catálogo. Remova dela primeiro.</string>
     <string name="section_about">Sobre e privacidade</string>
     <string name="about_text">Prova Acessível — software livre (GPL-3.0-or-later). Sem conta, sem nuvem, sem anúncios e sem permissão de internet. O app não lê o edital, não envia documentos à banca, não garante atendimento ou tempo adicional e não substitui as regras do edital. Se você trocar ou perder o celular sem exportação manual, os dados deste app são apagados.</string>
+
+    <!-- Plano do dia (Marco 4) -->
+    <string name="title_day_plan">Plano do dia da prova</string>
+    <string name="day_plan_open">Plano do dia da prova</string>
+    <string name="day_plan_intro">Prepare o dia da prova com calma: o que levar, trajeto, chegada e plano B. Confira no edital o que é permitido levar. O app não tem mapa nem localização: o endereço e a rota são os que você registrar.</string>
+    <string name="day_plan_progress">%1$d de %2$d itens feitos</string>
+    <string name="day_plan_section_times">Horários e trajeto</string>
+    <string name="day_plan_departure">Horário de sair</string>
+    <string name="day_plan_arrival">Horário-alvo de chegada</string>
+    <string name="day_plan_transport">Trajeto e meio de transporte</string>
+    <string name="day_plan_transport_support">Endereço colado, ônibus, carona, rota alternativa.</string>
+    <string name="day_plan_venue">Chegada: onde esperar</string>
+    <string name="day_plan_venue_support">Ponto mais calmo, banheiro, com quem falar se algo der errado.</string>
+    <string name="day_plan_sensory">Durante a prova</string>
+    <string name="day_plan_sensory_support">Como pedir ajuda ao fiscal, pausa se prevista, o que fazer se ruído ou luz incomodar.</string>
+    <string name="day_plan_plan_b">Plano B</string>
+    <string name="day_plan_plan_b_support">Transporte alternativo, contato de emergência, frase pronta para pedir ajuda.</string>
+    <string name="day_plan_after">Depois da prova</string>
+    <string name="day_plan_after_support">Como foi, o que guardar e prazo de recurso.</string>
+    <string name="day_plan_save">Salvar plano</string>
+    <string name="day_plan_saved">Plano salvo neste aparelho.</string>
+    <string name="day_plan_checklist">Checklist do dia</string>
+    <string name="day_plan_checklist_intro">Marque o que já fez. Desative o que não se aplica a esta prova; desativado não conta como pendência.</string>
+    <string name="day_section_before">Antes de sair — itens para levar</string>
+    <string name="day_section_travel">Trajeto</string>
+    <string name="day_section_arrival">Chegada</string>
+    <string name="day_section_during">Durante a prova</string>
+    <string name="day_section_after">Depois da prova</string>
+    <string name="day_item_done">Feito</string>
+    <string name="day_item_not_done">Não feito</string>
+    <string name="day_item_disabled">Desativado para esta prova</string>
+    <string name="day_item_disable">Desativar</string>
+    <string name="day_item_enable">Ativar</string>
+    <string name="day_item_delete">Apagar item</string>
+    <string name="day_item_new">Novo item do checklist</string>
+    <string name="day_item_section">Seção do novo item</string>
+    <string name="day_item_add">Adicionar item</string>
+    <string name="day_plan_reset">Desmarcar todos os itens</string>
+    <string name="day_plan_share">Compartilhar plano em texto</string>
+    <string name="day_plan_share_chooser">Compartilhar plano do dia</string>
 </resources>

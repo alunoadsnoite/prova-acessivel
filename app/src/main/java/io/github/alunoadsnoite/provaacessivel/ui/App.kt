@@ -31,6 +31,7 @@ import io.github.alunoadsnoite.provaacessivel.R
 import io.github.alunoadsnoite.provaacessivel.data.repository.DeadlineSnapshot
 import io.github.alunoadsnoite.provaacessivel.ui.card.AccommodationCardScreen
 import io.github.alunoadsnoite.provaacessivel.ui.card.CardPickerScreen
+import io.github.alunoadsnoite.provaacessivel.ui.dayplan.DayPlanScreen
 import io.github.alunoadsnoite.provaacessivel.ui.deadlines.DeadlineFormScreen
 import io.github.alunoadsnoite.provaacessivel.ui.documents.DocumentsPlaceholder
 import io.github.alunoadsnoite.provaacessivel.ui.exams.ExamDetailScreen
@@ -123,6 +124,7 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                                     if (screen.deadlineId == null) R.string.title_new_deadline
                                     else R.string.title_edit_deadline
                                 is Screen.AccommodationCard -> R.string.title_card
+                                is Screen.DayPlan -> R.string.title_day_plan
                             }
                         )
                     )
@@ -214,6 +216,7 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                     onNewDeadline = { navigate(Screen.DeadlineForm(s.examId, null)) },
                     onEditDeadline = { navigate(Screen.DeadlineForm(s.examId, it)) },
                     onOpenCard = { navigate(Screen.AccommodationCard(s.examId)) },
+                    onOpenDayPlan = { navigate(Screen.DayPlan(s.examId)) },
                     onDeadlineDeleted = { onDeadlineDeleted(it) }
                 )
                 is Screen.DeadlineForm -> DeadlineFormScreen(
@@ -225,6 +228,11 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                         back()
                         onDeadlineDeleted(snapshot)
                     }
+                )
+                is Screen.DayPlan -> DayPlanScreen(
+                    container = container,
+                    examId = s.examId,
+                    onBack = { back() }
                 )
                 is Screen.AccommodationCard -> AccommodationCardScreen(
                     container = container,

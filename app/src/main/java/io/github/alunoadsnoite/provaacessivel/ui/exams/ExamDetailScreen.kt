@@ -50,6 +50,7 @@ fun ExamDetailScreen(
     onNewDeadline: () -> Unit,
     onEditDeadline: (Long) -> Unit,
     onOpenCard: () -> Unit,
+    onOpenDayPlan: () -> Unit,
     onDeadlineDeleted: (DeadlineSnapshot) -> Unit
 ) {
     val exam by container.examRepository.observeById(examId).collectAsState(initial = null)
@@ -222,6 +223,7 @@ fun ExamDetailScreen(
             }
         }
         BigButton(stringResource(R.string.card_open), onOpenCard)
+        BigButton(stringResource(R.string.day_plan_open), onOpenDayPlan)
 
         current.notes?.takeIf { it.isNotBlank() }?.let { notes ->
             SectionTitle(stringResource(R.string.section_exam_notes))
