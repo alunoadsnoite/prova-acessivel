@@ -116,7 +116,6 @@
     <string name="exam_archived">Arquivada</string>
 
     <!-- Documentos (placeholder Marco 3) -->
-    <string name="documents_placeholder">O cofre de documentos criptografado entra em uma próxima etapa. Por enquanto, guarde laudo e comprovantes onde já estão — e leve o documento original exigido pela banca no dia da prova.</string>
 
     <!-- Formulário de prova -->
     <string name="exam_form_intro">Confira datas e exigências no edital. O app organiza o que você registrar.</string>
@@ -300,4 +299,73 @@
     <string name="day_plan_reset">Desmarcar todos os itens</string>
     <string name="day_plan_share">Compartilhar plano em texto</string>
     <string name="day_plan_share_chooser">Compartilhar plano do dia</string>
+
+    <!-- Cofre de documentos (Marco 3) -->
+    <string name="title_document_detail">Documento</string>
+    <string name="title_document_add">Adicionar documento</string>
+    <string name="documents_intro">Guarde cópias do laudo, comprovante de inscrição e deferimento neste aparelho, cifradas. Nada é enviado para a internet e o app não envia documentos à banca.</string>
+    <string name="documents_original_warning">A cópia no celular ajuda a organizar. Leve o documento original exigido pela banca.</string>
+    <string name="documents_loss_warning">Seus dados ficam só neste aparelho. Se trocar de celular ou apagar o app sem exportar, provas, prazos e documentos guardados serão perdidos.</string>
+    <string name="documents_empty_title">Nenhum documento guardado</string>
+    <string name="documents_empty_text">Guarde cópias do laudo, comprovante de inscrição e deferimento neste aparelho. Nada é enviado para a internet.</string>
+    <string name="documents_add">Adicionar documento</string>
+    <string name="documents_search">Buscar por nome</string>
+    <string name="documents_search_empty">Nenhum documento encontrado para esta busca e filtro.</string>
+    <string name="documents_filter_all">Todos</string>
+    <string name="documents_pick_file">Escolher arquivo</string>
+    <string name="documents_pick_hint">PDF, imagem JPEG ou PNG, até 25 MB. O arquivo é copiado e cifrado neste aparelho; o original fora do app não muda.</string>
+    <string name="document_name">Nome do documento</string>
+    <string name="document_category">Categoria</string>
+    <string name="document_exam">Prova vinculada</string>
+    <string name="document_exam_none">Sem prova vinculada</string>
+    <string name="document_issued">Data de emissão (opcional)</string>
+    <string name="document_expires">Validade (opcional)</string>
+    <string name="document_notes">Notas (opcional)</string>
+    <string name="document_notes_support">Não guarde senha neste app.</string>
+    <string name="document_save_import">Guardar no cofre</string>
+    <string name="document_save_edit">Salvar dados</string>
+    <string name="document_importing">Guardando e cifrando…</string>
+    <string name="document_imported">Documento guardado no cofre deste aparelho.</string>
+    <string name="document_saved">Dados do documento salvos.</string>
+    <string name="document_name_required">Informe um nome para o documento.</string>
+    <string name="document_open">Abrir documento</string>
+    <string name="document_edit_data">Editar dados</string>
+    <string name="document_share">Compartilhar</string>
+    <string name="document_delete">Excluir cópia</string>
+    <string name="document_share_title">Compartilhar este documento?</string>
+    <string name="document_share_text">O arquivo sairá do cofre e será entregue ao aplicativo que você escolher. Confira o destinatário antes de enviar.</string>
+    <string name="document_share_confirm">Escolher aplicativo</string>
+    <string name="document_share_chooser">Compartilhar documento</string>
+    <string name="document_delete_title">Excluir esta cópia?</string>
+    <string name="document_delete_text">Só a cópia guardada neste app será apagada. O arquivo original fora do app não será alterado.</string>
+    <string name="document_delete_confirm">Excluir cópia</string>
+    <string name="document_deleted">Cópia excluída deste aparelho.</string>
+    <string name="document_type_pdf">PDF</string>
+    <string name="document_type_image">Imagem</string>
+    <string name="document_size_kb">%1$d KB</string>
+    <string name="document_size_mb">%1$s MB</string>
+    <string name="document_imported_at">Guardado em %1$s</string>
+    <string name="document_issued_at">Emitido em %1$s</string>
+    <string name="document_expires_at">Validade: %1$s</string>
+    <string name="document_expired">Validade informada vencida em %1$s. Confira se a banca aceita este documento ou se é preciso emitir outro.</string>
+    <string name="document_linked_exam">Prova: %1$s</string>
+    <string name="document_preview_image">Imagem do documento %1$s</string>
+    <string name="document_pdf_page">Página %1$d de %2$d do documento</string>
+    <string name="document_pdf_prev">Página anterior</string>
+    <string name="document_pdf_next">Próxima página</string>
+    <string name="document_loading_preview">Abrindo documento…</string>
+    <string name="document_category_laudo">Laudo</string>
+    <string name="document_category_identity">Documento de identidade</string>
+    <string name="document_category_ciptea">CIPTEA/carteira</string>
+    <string name="document_category_registration">Comprovante de inscrição</string>
+    <string name="document_category_accommodation_request">Pedido de atendimento</string>
+    <string name="document_category_decision">Deferimento/indeferimento</string>
+    <string name="document_category_exam_location_card">Cartão de local de prova</string>
+    <string name="document_category_other">Outro</string>
+    <string name="vault_error_unsupported">Este tipo de arquivo não é aceito aqui. Escolha um PDF ou imagem JPEG ou PNG.</string>
+    <string name="vault_error_too_large">Este arquivo é maior que 25 MB. Escolha uma cópia menor ou divida o documento.</string>
+    <string name="vault_error_open">Não foi possível abrir este documento neste aparelho. A cópia continua guardada; se o problema repetir, importe o documento de novo.</string>
+    <string name="vault_error_import">Não foi possível guardar o documento. Nenhuma cópia incompleta foi mantida. Tente novamente.</string>
+    <string name="section_documents">Documentos desta prova</string>
+    <string name="exam_documents_empty">Nenhum documento vinculado a esta prova. Vincule na aba Documentos, ao adicionar ou editar um documento.</string>
 </resources>

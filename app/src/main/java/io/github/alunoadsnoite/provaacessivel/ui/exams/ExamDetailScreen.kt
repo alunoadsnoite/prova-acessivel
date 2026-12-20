@@ -51,6 +51,7 @@ fun ExamDetailScreen(
     onEditDeadline: (Long) -> Unit,
     onOpenCard: () -> Unit,
     onOpenDayPlan: () -> Unit,
+    onOpenDocument: (String) -> Unit,
     onDeadlineDeleted: (DeadlineSnapshot) -> Unit
 ) {
     val exam by container.examRepository.observeById(examId).collectAsState(initial = null)
@@ -59,6 +60,8 @@ fun ExamDetailScreen(
     val accommodations by container.accommodationRepository.observeForExam(examId)
         .collectAsState(initial = emptyList())
     val catalog by container.accommodationRepository.observeCatalog()
+        .collectAsState(initial = emptyList())
+    val documents by container.documentRepository.observeByExam(examId)
         .collectAsState(initial = emptyList())
     val scope = rememberCoroutineScope()
     var confirmDelete by remember { mutableStateOf(false) }
@@ -224,6 +227,15 @@ fun ExamDetailScreen(
         }
         BigButton(stringResource(R.string.card_open), onOpenCard)
         BigButton(stringResource(R.string.day_plan_open), onOpenDayPlan)
+
+        SectionTitle(stringResource(R.string.section_documents))
+        if (documents.isEmpty()) {
+            Text(stringResource(R.string.exam_documents_empty))
+        } else {
+            documents.forEach { doc ->
+                BigOutlinedButton(doc.displayName) { onOpenDocument(doc.id) }
+            }
+        }
 
         current.notes?.takeIf { it.isNotBlank() }?.let { notes ->
             SectionTitle(stringResource(R.string.section_exam_notes))

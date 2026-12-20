@@ -33,7 +33,8 @@ import io.github.alunoadsnoite.provaacessivel.ui.card.AccommodationCardScreen
 import io.github.alunoadsnoite.provaacessivel.ui.card.CardPickerScreen
 import io.github.alunoadsnoite.provaacessivel.ui.dayplan.DayPlanScreen
 import io.github.alunoadsnoite.provaacessivel.ui.deadlines.DeadlineFormScreen
-import io.github.alunoadsnoite.provaacessivel.ui.documents.DocumentsPlaceholder
+import io.github.alunoadsnoite.provaacessivel.ui.documents.DocumentDetailScreen
+import io.github.alunoadsnoite.provaacessivel.ui.documents.DocumentsScreen
 import io.github.alunoadsnoite.provaacessivel.ui.exams.ExamDetailScreen
 import io.github.alunoadsnoite.provaacessivel.ui.exams.ExamFormScreen
 import io.github.alunoadsnoite.provaacessivel.ui.exams.ExamsScreen
@@ -125,6 +126,7 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                                     else R.string.title_edit_deadline
                                 is Screen.AccommodationCard -> R.string.title_card
                                 is Screen.DayPlan -> R.string.title_day_plan
+                                is Screen.DocumentDetail -> R.string.title_document_detail
                             }
                         )
                     )
@@ -191,7 +193,15 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                     onNewExam = { navigate(Screen.ExamForm(null)) },
                     onOpenExam = { navigate(Screen.ExamDetail(it)) }
                 )
-                Screen.Documents -> DocumentsPlaceholder()
+                Screen.Documents -> DocumentsScreen(
+                    container = container,
+                    onOpenDocument = { navigate(Screen.DocumentDetail(it)) }
+                )
+                is Screen.DocumentDetail -> DocumentDetailScreen(
+                    container = container,
+                    documentId = s.documentId,
+                    onBack = { back() }
+                )
                 Screen.CardTab -> CardPickerScreen(container) {
                     navigate(Screen.AccommodationCard(it))
                 }
@@ -217,6 +227,7 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                     onEditDeadline = { navigate(Screen.DeadlineForm(s.examId, it)) },
                     onOpenCard = { navigate(Screen.AccommodationCard(s.examId)) },
                     onOpenDayPlan = { navigate(Screen.DayPlan(s.examId)) },
+                    onOpenDocument = { navigate(Screen.DocumentDetail(it)) },
                     onDeadlineDeleted = { onDeadlineDeleted(it) }
                 )
                 is Screen.DeadlineForm -> DeadlineFormScreen(

@@ -14,6 +14,7 @@ sealed interface Screen {
     data class DeadlineForm(val examId: Long, val deadlineId: Long?) : Screen
     data class AccommodationCard(val examId: Long) : Screen
     data class DayPlan(val examId: Long) : Screen
+    data class DocumentDetail(val documentId: String) : Screen
 }
 
 val Screen.isTopLevel: Boolean
