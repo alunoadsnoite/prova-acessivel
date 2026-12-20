@@ -99,6 +99,16 @@ Para não criar expectativa errada, isto é dito de forma direta:
 - Compartilhamento do cartão **somente como texto**, apenas quando você toca em
   compartilhar e escolhe o aplicativo de destino.
 
+### Plano do dia da prova
+
+- Em cada prova, plano do dia com horário de sair, horário-alvo de chegada,
+  trajeto, onde esperar, o que fazer durante a prova, plano B e depois.
+- Checklist marcável com modelo inicial (antes de sair, trajeto, chegada,
+  durante e depois), itens ativáveis/desativáveis, itens novos e progresso.
+- Compartilhar o plano em texto, só quando você toca em compartilhar.
+- Sem mapa e sem localização: endereço e rota são os que você registrar.
+  Confira no edital o que é permitido levar.
+
 ### Perfil
 
 - Nome que aparece no cartão, frase para a equipe de aplicação, acomodações
@@ -115,8 +125,6 @@ O plano completo está em [ESCOPO.md](ESCOPO.md),
   importadas pelo seletor de arquivos do Android, com visualização de imagem em
   memória e de PDF pelo visualizador nativo. O cofre guarda a cópia; ele não
   envia nada à banca.
-- **Marco 4 — Plano do dia da prova:** trajeto, itens para levar, horários e
-  plano B, em lista simples e literal.
 - **Marco 5 — Endurecimento e F-Droid:** revisão de segurança e acessibilidade,
   ícone e capturas finais, metadados completos e submissão ao F-Droid.
 - **Também previstos para o MVP:** primeira abertura guiada, ajuda/glossário em

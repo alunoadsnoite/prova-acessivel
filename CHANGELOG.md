@@ -1,5 +1,13 @@
 # Changelog
 
+## Marco 4 — Plano do dia da prova
+
+- Plano do dia por prova: horário de sair e de chegada, trajeto, chegada,
+  durante a prova, plano B e depois, com compartilhar em texto.
+- Checklist marcável com modelo inicial em 5 seções (antes de sair, trajeto,
+  chegada, durante, depois), itens desativáveis e novos, progresso e
+  desmarcar todos. Sem mapa nem localização.
+
 ## Correção — abertura com dados da primeira fatia de teste
 
 - Quem instalou a primeira fatia de teste e depois esta versão via o app
