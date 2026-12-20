@@ -1,0 +1,1 @@
+App offline para concurseiros PcD e autistas organizarem prazos do edital, laudo, atendimento especializado, tempo adicional e o cartão de acomodações para a equipe de aplicação. Sem conta, sem nuvem e sem permissão de internet: tudo fica no aparelho. O app não lê o edital automaticamente e não envia documentos à banca.
