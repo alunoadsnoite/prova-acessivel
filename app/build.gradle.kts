@@ -8,6 +8,7 @@ plugins {
 android {
     namespace = "io.github.alunoadsnoite.provaacessivel"
     compileSdk = 35
+    buildToolsVersion = "35.0.0"
 
     defaultConfig {
         applicationId = "io.github.alunoadsnoite.provaacessivel"
