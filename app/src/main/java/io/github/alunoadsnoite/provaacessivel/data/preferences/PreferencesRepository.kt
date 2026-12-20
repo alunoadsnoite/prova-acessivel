@@ -22,6 +22,9 @@ interface PreferencesRepository {
     suspend fun setRemindersEnabled(enabled: Boolean)
     suspend fun setOnboardingDone(done: Boolean)
     suspend fun setCardTextScale(scale: Float)
+
+    /** Apaga todas as preferências (só na ação explícita de apagar dados). */
+    suspend fun clearAll()
 }
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "preferences")
@@ -48,6 +51,10 @@ class DataStorePreferencesRepository(context: Context) : PreferencesRepository {
 
     override suspend fun setCardTextScale(scale: Float) {
         store.edit { it[KEY_CARD_SCALE] = scale.coerceIn(0.8f, 1.8f) }
+    }
+
+    override suspend fun clearAll() {
+        store.edit { it.clear() }
     }
 
     private companion object {

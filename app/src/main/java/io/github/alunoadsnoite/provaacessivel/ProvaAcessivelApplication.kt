@@ -16,9 +16,9 @@ class ProvaAcessivelApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         container = AppContainer(this)
+        // initialize() nunca lança: banco incompatível vira tela orientada.
         appScope.launch {
-            container.profileRepository.ensureProfileAndSeed()
-            container.reminderScheduler.reconcileAll()
+            container.initialize()
         }
     }
 }

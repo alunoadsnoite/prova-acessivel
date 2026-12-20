@@ -1,5 +1,13 @@
 # Changelog
 
+## Correção — abertura com dados da primeira fatia de teste
+
+- Quem instalou a primeira fatia de teste e depois esta versão via o app
+  fechar ao abrir: o banco antigo tinha o mesmo nome e a mesma versão, mas
+  outro formato. Agora o app detecta isso antes de ler os dados e mostra uma
+  tela explicando, com opção de apagar os dados do app e começar de novo.
+  Nada é apagado sem confirmação.
+
 ## Marcos 1 e 2 — fundação, provas, prazos e lembretes
 
 - Schema local congelado (Room v1, schema exportado e versionado), preferências

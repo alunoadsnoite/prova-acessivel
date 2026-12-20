@@ -4,9 +4,13 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import io.github.alunoadsnoite.provaacessivel.ui.DeepLink
 import io.github.alunoadsnoite.provaacessivel.ui.ProvaAcessivelApp
+import io.github.alunoadsnoite.provaacessivel.ui.startup.StartupBlockedScreen
+import io.github.alunoadsnoite.provaacessivel.ui.startup.StartupCheckingScreen
 import io.github.alunoadsnoite.provaacessivel.ui.theme.ProvaAcessivelTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,7 +23,26 @@ class MainActivity : ComponentActivity() {
         val container = (application as ProvaAcessivelApplication).container
         setContent {
             ProvaAcessivelTheme {
-                ProvaAcessivelApp(container = container, deepLink = deepLinkState.value)
+                val startupState by container.startupState.collectAsState()
+                when (startupState) {
+                    StartupState.Checking -> StartupCheckingScreen()
+                    StartupState.Ready -> ProvaAcessivelApp(
+                        container = container,
+                        deepLink = deepLinkState.value
+                    )
+                    StartupState.IncompatibleDatabase -> StartupBlockedScreen(
+                        incompatibleDatabase = true,
+                        onRetry = { container.initialize() },
+                        onEraseAllData = { container.eraseAllDataAndRestart() },
+                        onClose = { finish() }
+                    )
+                    StartupState.Failed -> StartupBlockedScreen(
+                        incompatibleDatabase = false,
+                        onRetry = { container.initialize() },
+                        onEraseAllData = { container.eraseAllDataAndRestart() },
+                        onClose = { finish() }
+                    )
+                }
             }
         }
     }

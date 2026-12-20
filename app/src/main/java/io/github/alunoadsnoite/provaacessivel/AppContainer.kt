@@ -1,8 +1,13 @@
 package io.github.alunoadsnoite.provaacessivel
 
 import android.content.Context
+import android.database.sqlite.SQLiteException
 import androidx.room.Room
+import androidx.work.WorkManager
 import io.github.alunoadsnoite.provaacessivel.data.local.AppDatabase
+import io.github.alunoadsnoite.provaacessivel.data.local.DATABASE_NAME
+import io.github.alunoadsnoite.provaacessivel.data.local.DatabaseCompatibility
+import io.github.alunoadsnoite.provaacessivel.data.local.checkDatabaseCompatibility
 import io.github.alunoadsnoite.provaacessivel.data.preferences.DataStorePreferencesRepository
 import io.github.alunoadsnoite.provaacessivel.data.preferences.PreferencesRepository
 import io.github.alunoadsnoite.provaacessivel.data.repository.AccommodationRepository
@@ -16,6 +21,24 @@ import io.github.alunoadsnoite.provaacessivel.data.repository.ProfileRepositoryI
 import io.github.alunoadsnoite.provaacessivel.notifications.ReminderReconciler
 import io.github.alunoadsnoite.provaacessivel.notifications.ReminderScheduler
 import java.time.Clock
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.withContext
+
+/** Estado da abertura do app. A UI só entra no app em [Ready]. */
+sealed interface StartupState {
+    data object Checking : StartupState
+    data object Ready : StartupState
+
+    /** Banco antigo/corrompido neste aparelho. Nada foi apagado ainda. */
+    data object IncompatibleDatabase : StartupState
+
+    /** Falha inesperada ao abrir. Nada foi apagado ainda. */
+    data object Failed : StartupState
+}
 
 /** DI manual (D9): instância única criada na Application. */
 class AppContainer(context: Context) {
@@ -27,7 +50,7 @@ class AppContainer(context: Context) {
     val database: AppDatabase = Room.databaseBuilder(
         appContext,
         AppDatabase::class.java,
-        "prova-acessivel.db"
+        DATABASE_NAME
     ).build()
 
     val preferences: PreferencesRepository = DataStorePreferencesRepository(appContext)
@@ -46,4 +69,61 @@ class AppContainer(context: Context) {
 
     val accommodationRepository: AccommodationRepository =
         AccommodationRepositoryImpl(database, clock)
+
+    private val _startupState = MutableStateFlow<StartupState>(StartupState.Checking)
+    val startupState: StateFlow<StartupState> = _startupState.asStateFlow()
+
+    /**
+     * Abertura segura: confere o arquivo do banco antes de qualquer leitura
+     * do Room. Banco pré-tag incompatível ou corrompido vira tela orientada
+     * ([StartupState.IncompatibleDatabase]), nunca crash nem apagamento
+     * automático. Nenhuma exceção daqui pode derrubar o processo.
+     */
+    suspend fun initialize() {
+        _startupState.value = StartupState.Checking
+        try {
+            val compatibility = withContext(Dispatchers.IO) {
+                checkDatabaseCompatibility(appContext)
+            }
+            if (compatibility != DatabaseCompatibility.COMPATIBLE) {
+                _startupState.value = StartupState.IncompatibleDatabase
+                return
+            }
+            profileRepository.ensureProfileAndSeed()
+            reminderScheduler.reconcileAll()
+            _startupState.value = StartupState.Ready
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: IllegalStateException) {
+            // Room recusou o arquivo (schema/identity hash): mesmo caminho
+            // orientado, sem apagar nada por conta própria.
+            _startupState.value = StartupState.IncompatibleDatabase
+        } catch (e: SQLiteException) {
+            _startupState.value = StartupState.IncompatibleDatabase
+        } catch (e: Exception) {
+            _startupState.value = StartupState.Failed
+        }
+    }
+
+    /**
+     * Apaga os dados locais e começa de novo. Só pode ser chamado depois da
+     * confirmação explícita da pessoa na tela de incompatibilidade.
+     */
+    suspend fun eraseAllDataAndRestart(): Boolean {
+        return try {
+            withContext(Dispatchers.IO) {
+                WorkManager.getInstance(appContext).cancelAllWork()
+                database.close()
+                appContext.deleteDatabase(DATABASE_NAME)
+            }
+            preferences.clearAll()
+            initialize()
+            _startupState.value == StartupState.Ready
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            _startupState.value = StartupState.Failed
+            false
+        }
+    }
 }

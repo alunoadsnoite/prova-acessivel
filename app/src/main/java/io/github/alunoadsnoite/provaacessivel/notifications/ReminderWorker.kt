@@ -9,6 +9,8 @@ import androidx.core.content.ContextCompat
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import io.github.alunoadsnoite.provaacessivel.ProvaAcessivelApplication
+import io.github.alunoadsnoite.provaacessivel.data.local.DatabaseCompatibility
+import io.github.alunoadsnoite.provaacessivel.data.local.checkDatabaseCompatibility
 import io.github.alunoadsnoite.provaacessivel.data.local.entity.ReminderDeliveryEntity
 import io.github.alunoadsnoite.provaacessivel.domain.deadline.dueKey
 import io.github.alunoadsnoite.provaacessivel.domain.model.DeadlineStatus
@@ -30,6 +32,14 @@ class ReminderWorker(
         }
         val kind = runCatching { OffsetKind.valueOf(kindName) }.getOrNull()
             ?: return Result.success()
+
+        // Banco de teste antigo/corrompido: não tenta ler (o Room lançaria
+        // exceção) e não apaga nada. A tela de abertura orienta a pessoa.
+        if (checkDatabaseCompatibility(applicationContext) !=
+            DatabaseCompatibility.COMPATIBLE
+        ) {
+            return Result.failure()
+        }
 
         val container = (applicationContext as ProvaAcessivelApplication).container
         val db = container.database

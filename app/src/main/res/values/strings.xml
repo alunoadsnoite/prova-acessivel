@@ -7,6 +7,20 @@
     <string name="notification_title">Prazo da prova: %1$s</string>
     <string name="notification_text">%1$s — %2$s, %3$s. Toque para conferir.</string>
 
+    <!-- Abertura / banco incompatível -->
+    <string name="startup_checking">Abrindo o Prova Acessível…</string>
+    <string name="startup_incompatible_title">Dados de uma versão de teste antiga</string>
+    <string name="startup_incompatible_text">Neste aparelho há dados guardados por uma versão de teste anterior do Prova Acessível, em um formato que esta versão não consegue ler.\n\nNada foi apagado ainda. Para continuar, é preciso apagar os dados deste app neste aparelho e começar de novo. Provas, prazos e perfil cadastrados na versão de teste serão perdidos.\n\nIsso apaga só os dados deste app neste aparelho. Não apaga inscrição, pedido de atendimento nem nenhum documento fora do app.</string>
+    <string name="startup_failed_title">Não foi possível abrir o app</string>
+    <string name="startup_failed_text">Algo falhou ao abrir os dados guardados neste aparelho. Nada foi apagado ainda.\n\nVocê pode tentar de novo. Se continuar falhando, apagar os dados deste app neste aparelho e começar de novo costuma resolver. Provas, prazos e perfil cadastrados aqui serão perdidos.</string>
+    <string name="startup_retry">Tentar de novo</string>
+    <string name="startup_erase">Apagar dados e começar de novo</string>
+    <string name="startup_erase_title">Apagar os dados deste app?</string>
+    <string name="startup_erase_text">Provas, prazos, acomodações e perfil guardados neste aparelho serão apagados. Não há como desfazer.</string>
+    <string name="startup_erase_confirm">Apagar tudo</string>
+    <string name="startup_erasing">Apagando…</string>
+    <string name="startup_erase_failed">Não foi possível apagar. Feche o app e tente de novo, ou apague os dados do app nas configurações do aparelho.</string>
+
     <!-- Navegação -->
     <string name="title_home">Prova Acessível</string>
     <string name="title_exams">Minhas provas</string>
