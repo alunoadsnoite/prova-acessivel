@@ -6,8 +6,8 @@ edital e os pedidos de atendimento especializado e tempo adicional — sem conta
 sem nuvem, sem anúncios e **sem permissão de internet**. Tudo o que você
 registra fica somente no seu aparelho.
 
-> **Estado do projeto:** versão de desenvolvimento `0.1.0`, Marcos 1 e 2 do plano
-> concluídos e testados em aparelho real. O aplicativo ainda **não está na Play
+> **Estado do projeto:** versão de desenvolvimento, Marcos 1, 2, 3 e 4 do plano
+> concluídos (provas, prazos, lembretes, cofre de documentos e plano do dia). O aplicativo ainda **não está na Play
 > Store nem no F-Droid**; por enquanto, a instalação é manual, a partir do código
 > ou de um APK de depuração (veja [Como compilar e testar](#como-compilar-e-testar)).
 
@@ -53,7 +53,7 @@ Para não criar expectativa errada, isto é dito de forma direta:
 - **Não tem conta nem sincronização.** Se o aparelho for perdido ou trocado sem
   uma exportação manual (recurso planejado para a v1.1), os dados se perdem.
 
-## Funcionalidades atuais (Marcos 1 e 2)
+## Funcionalidades atuais (Marcos 1 a 4)
 
 ### Provas
 
@@ -109,6 +109,22 @@ Para não criar expectativa errada, isto é dito de forma direta:
 - Sem mapa e sem localização: endereço e rota são os que você registrar.
   Confira no edital o que é permitido levar.
 
+### Cofre de documentos
+
+- Importe cópias de laudo, identidade, CIPTEA, comprovante de inscrição,
+  pedido de atendimento, deferimento/indeferimento e cartão de local de
+  prova pelo seletor de arquivos do Android — PDF, JPEG ou PNG, até 25 MB.
+- Cada cópia é cifrada no aparelho com AES-256-GCM e chave guardada no
+  Android Keystore. Os metadados (nome, categoria, prova vinculada, datas)
+  ficam no banco local; nenhum documento sai do aparelho sem você tocar em
+  compartilhar e escolher o destino.
+- Abrir imagem mostra a cópia na memória, sem arquivo temporário. Abrir PDF
+  usa o visualizador nativo do Android sobre uma cópia temporária apagada ao
+  fechar. Compartilhar gera cópia temporária que expira em 24 horas.
+- Sem miniaturas e sem biometria nesta versão. A cópia no celular não
+  substitui o documento original exigido pela banca, e o aplicativo não envia
+  o laudo para ninguém.
+
 ### Perfil
 
 - Nome que aparece no cartão, frase para a equipe de aplicação, acomodações
@@ -120,11 +136,6 @@ O plano completo está em [ESCOPO.md](ESCOPO.md),
 [REVISAO-ARQUITETURA.md](REVISAO-ARQUITETURA.md) e
 [PLANO-MARCOS-1-2.md](PLANO-MARCOS-1-2.md). Resumo:
 
-- **Marco 3 — Cofre de documentos:** guardar cópias cifradas de laudo e
-  comprovantes no aparelho (AES-256-GCM com chave no Android Keystore),
-  importadas pelo seletor de arquivos do Android, com visualização de imagem em
-  memória e de PDF pelo visualizador nativo. O cofre guarda a cópia; ele não
-  envia nada à banca.
 - **Marco 5 — Endurecimento e F-Droid:** revisão de segurança e acessibilidade,
   ícone e capturas finais, metadados completos e submissão ao F-Droid.
 - **Também previstos para o MVP:** primeira abertura guiada, ajuda/glossário em

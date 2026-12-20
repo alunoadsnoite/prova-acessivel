@@ -8,8 +8,13 @@ O Prova Acessível foi feito para guardar informações sensíveis **só no seu 
 - Provas, prazos, acomodações e perfil ficam num banco de dados local do aparelho.
 - O backup automático do Android está desligado para este app: trocar ou perder o
   celular sem exportação manual apaga os dados.
-- Compartilhar o cartão (somente texto) só acontece quando você toca em compartilhar
-  e escolhe o aplicativo de destino. Confira o destinatário antes de enviar.
+- Documentos que você importa para o cofre ficam cifrados no aparelho
+  (AES-256-GCM, chave no Android Keystore). Abrir imagem não cria arquivo
+  temporário; abrir PDF e compartilhar criam cópia temporária que expira em
+  24 horas. Nada é enviado sem você tocar em compartilhar.
+- Compartilhar o cartão (somente texto) ou um documento só acontece quando você
+  toca em compartilhar e escolhe o aplicativo de destino. Confira o
+  destinatário antes de enviar: o arquivo compartilhado sai do cofre.
 - As únicas permissões são **notificações** (opcional, pedida só ao ativar os
   lembretes), **vibração**, **manter o aparelho acordado** para entregar o lembrete
   e **reagendar após reiniciar** o aparelho. Sem internet, sem localização e sem

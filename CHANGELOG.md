@@ -1,5 +1,19 @@
 # Changelog
 
+## Marco 3 — Cofre de documentos criptografado
+
+- Importação pelo seletor de arquivos do Android (PDF, JPEG ou PNG, até
+  25 MB), com tipo conferido pelos magic bytes do arquivo e cópia cifrada
+  com AES-256-GCM e chave no Android Keystore, sem biometria nesta versão.
+- Lista com busca e filtro por categoria, vínculo opcional com uma prova,
+  datas de emissão/validade com alerta textual de validade vencida e notas.
+- Abrir imagem em memória, sem temporário; abrir PDF pelo visualizador
+  nativo sobre temporário apagado ao fechar; compartilhar só após
+  confirmação, com cópia temporária que expira em 24 horas; excluir com
+  confirmação. Metadados no banco local, nenhum arquivo em texto puro.
+- Aviso de perda ao importar o primeiro documento: trocar de celular ou
+  apagar o app sem exportar apaga os documentos guardados.
+
 ## Marco 4 — Plano do dia da prova
 
 - Plano do dia por prova: horário de sair e de chegada, trajeto, chegada,
