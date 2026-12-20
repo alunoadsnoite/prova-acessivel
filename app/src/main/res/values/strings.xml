@@ -2,6 +2,248 @@
 <resources>
     <string name="app_name">Prova Acessível</string>
     <string name="default_card_phrase">Olá, eu solicitei atendimento especializado neste concurso. Pode me orientar sobre a sala e as acomodações deferidas, por favor?</string>
-    <string name="notification_channel_name">Lembretes de prazo</string>
+    <string name="notification_channel_name">Prazos</string>
     <string name="notification_channel_description">Lembretes locais dos prazos das suas provas. Nada sai do aparelho.</string>
+    <string name="notification_title">Prazo da prova: %1$s</string>
+    <string name="notification_text">%1$s — %2$s, %3$s. Toque para conferir.</string>
+
+    <!-- Navegação -->
+    <string name="title_home">Prova Acessível</string>
+    <string name="title_exams">Minhas provas</string>
+    <string name="title_documents">Documentos</string>
+    <string name="title_card">Cartão de acomodações</string>
+    <string name="title_profile">Perfil e acomodações</string>
+    <string name="title_new_exam">Nova prova</string>
+    <string name="title_edit_exam">Editar prova</string>
+    <string name="title_template_picker">Prazos para acompanhar</string>
+    <string name="title_exam_detail">Detalhe da prova</string>
+    <string name="title_new_deadline">Novo prazo</string>
+    <string name="title_edit_deadline">Editar prazo</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_exams">Provas</string>
+    <string name="nav_documents">Documentos</string>
+    <string name="nav_card">Cartão</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="loading">Carregando…</string>
+    <string name="back">Voltar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Fechar</string>
+    <string name="delete">Apagar</string>
+    <string name="remove">Remover</string>
+    <string name="edit">Editar</string>
+    <string name="understood">Entendi</string>
+    <string name="undo">Desfazer</string>
+
+    <!-- Início -->
+    <string name="home_greeting">Olá, %1$s</string>
+    <string name="home_intro">Organize prazos, laudo, atendimento especializado e o dia da prova em um só lugar. O app funciona sem internet e não envia seus documentos para nenhum servidor. Ele não lê o edital por você: confira as datas no edital e registre aqui.</string>
+    <string name="home_welcome_title">Antes de começar</string>
+    <string name="home_welcome_text">Tudo fica só neste aparelho, sem conta e sem nuvem. Se você trocar ou perder o celular sem exportação manual, os dados deste app são apagados. Confira prazos e exigências no edital: o app organiza o que você registrar e não garante deferimento.</string>
+    <string name="home_no_exams_title">Nenhuma prova cadastrada ainda</string>
+    <string name="home_no_exams_text">Cadastre sua primeira prova e registre os prazos do edital. O app lembra você neste aparelho, sem internet.</string>
+    <string name="home_first_exam">Cadastrar primeira prova</string>
+    <string name="home_no_deadline_7d">Nenhum prazo nos próximos 7 dias. Suas provas continuam guardadas. Confira o edital se alguma data mudou.</string>
+    <string name="home_next_deadline">Próximo prazo</string>
+    <string name="home_next_7d">Próximos 7 dias</string>
+    <string name="home_active_exams">Minhas provas ativas</string>
+    <string name="home_new_exam">Nova prova</string>
+    <string name="home_open_card">Abrir cartão de acomodações</string>
+    <string name="home_profile">Perfil e acomodações</string>
+    <string name="exam_done_count">%1$d de %2$d itens feitos</string>
+    <string name="exam_open">Abrir prova</string>
+    <string name="exam_date_label">Prova: %1$s</string>
+    <string name="exam_date_missing">Data da prova não informada</string>
+    <string name="home_alert_title">Prazos que precisam de atenção</string>
+    <plurals name="home_alert">
+        <item quantity="one">%1$d prazo vencido ou vencendo hoje. Toque para conferir.</item>
+        <item quantity="other">%1$d prazos vencidos ou vencendo hoje. Toque para conferir.</item>
+    </plurals>
+
+    <!-- Prazos / status -->
+    <string name="deadline_mark_done">Marcar como feito</string>
+    <string name="deadline_delete">Excluir prazo</string>
+    <string name="deadline_deleted">Prazo excluído.</string>
+    <string name="deadline_no_date">Data não informada</string>
+    <string name="deadline_source">Fonte: %1$s</string>
+    <string name="status_todo">A fazer</string>
+    <string name="status_done">Feito</string>
+    <string name="status_waiting">Aguardando banca</string>
+    <string name="status_rejected">Indeferido</string>
+    <string name="derived_overdue">Vencido</string>
+    <string name="derived_today">Vence hoje</string>
+    <string name="derived_upcoming">Próximo</string>
+    <string name="derived_no_date">Sem data</string>
+    <string name="derived_done">Feito</string>
+    <string name="derived_waiting">Aguardando banca</string>
+    <string name="derived_rejected">Indeferido — ver recurso</string>
+    <string name="days_today">vence hoje</string>
+    <string name="days_tomorrow">vence amanhã</string>
+    <string name="days_in">vence em %1$d dias</string>
+    <string name="days_yesterday">venceu ontem</string>
+    <string name="days_ago">venceu há %1$d dias</string>
+    <string name="days_no_date">data não informada</string>
+    <string name="offset_d7">7 dias antes</string>
+    <string name="offset_d3">3 dias antes</string>
+    <string name="offset_d1">1 dia antes</string>
+    <string name="offset_day">No dia</string>
+    <string name="offset_h2">2 horas antes</string>
+
+    <!-- Lista de provas -->
+    <string name="exams_search_label">Buscar por órgão, cargo ou banca</string>
+    <string name="exams_filter_active">Ativas</string>
+    <string name="exams_filter_archived">Arquivadas</string>
+    <string name="exams_filter_all">Todas</string>
+    <string name="exams_empty_none">Nenhuma prova cadastrada ainda.</string>
+    <string name="exams_empty_search">Nenhuma prova encontrada para “%1$s”. Confira a escrita ou limpe a busca.</string>
+    <string name="exams_empty_archived">Nenhuma prova arquivada.</string>
+    <string name="exams_empty_here">Nenhuma prova aqui.</string>
+    <string name="exams_clear_search">Limpar busca</string>
+    <string name="exam_board">Banca: %1$s</string>
+    <string name="exam_archived">Arquivada</string>
+
+    <!-- Documentos (placeholder Marco 3) -->
+    <string name="documents_placeholder">O cofre de documentos criptografado entra em uma próxima etapa. Por enquanto, guarde laudo e comprovantes onde já estão — e leve o documento original exigido pela banca no dia da prova.</string>
+
+    <!-- Formulário de prova -->
+    <string name="exam_form_intro">Confira datas e exigências no edital. O app organiza o que você registrar.</string>
+    <string name="field_exam_title">Título da prova</string>
+    <string name="field_exam_title_support">Vazio usa órgão e cargo.</string>
+    <string name="field_organization">Órgão ou concurso *</string>
+    <string name="field_role">Cargo *</string>
+    <string name="field_board">Banca organizadora</string>
+    <string name="field_exam_date">Data da prova</string>
+    <string name="field_exam_time">Hora da prova</string>
+    <string name="field_city">Cidade</string>
+    <string name="field_venue">Local da prova</string>
+    <string name="field_room">Sala/bloco</string>
+    <string name="field_edital_ref">Referência do edital (texto ou link colado)</string>
+    <string name="field_edital_ref_support">Só fica guardado aqui. O app não baixa nem lê o edital.</string>
+    <string name="field_registration">Número de inscrição</string>
+    <string name="field_registration_support">Guarde só o número de inscrição, se quiser. Não guarde senha neste app.</string>
+    <string name="field_pcd_question">Concorre como PcD?</string>
+    <string name="pcd_yes">Sim</string>
+    <string name="pcd_no">Não</string>
+    <string name="pcd_unspecified">Prefiro não informar</string>
+    <string name="field_notes">Notas</string>
+    <string name="exam_save">Salvar prova</string>
+    <string name="error_organization">Informe o órgão ou concurso.</string>
+    <string name="error_role">Informe o cargo.</string>
+    <string name="error_date">Confira a data. Use dia, mês e ano válidos (dd/mm/aaaa).</string>
+    <string name="error_time">Confira a hora. Use hh:mm, por exemplo 08:00.</string>
+    <string name="discard_title">Descartar alterações?</string>
+    <string name="discard_text">Você alterou este formulário e ainda não salvou. Se sair agora, as alterações são perdidas.</string>
+    <string name="discard_confirm">Descartar</string>
+    <string name="discard_keep">Continuar editando</string>
+
+    <!-- Modelo de prazos -->
+    <string name="template_intro">Estes são lembretes comuns. Confira o edital da sua prova, desligue o que não se aplica e preencha as datas depois. O app não lê o edital automaticamente.</string>
+    <string name="template_use">Usar estes prazos</string>
+    <string name="template_none">Começar sem prazos</string>
+
+    <!-- Detalhe da prova -->
+    <string name="exam_place">Local: %1$s</string>
+    <string name="exam_room">Sala/bloco: %1$s</string>
+    <string name="exam_archived_note">Esta prova está arquivada. Lembretes suspensos.</string>
+    <string name="section_deadlines">Prazos</string>
+    <string name="deadlines_empty">Nenhum prazo cadastrado. Adicione as datas do edital para receber lembretes locais.</string>
+    <string name="deadline_add">Adicionar prazo</string>
+    <string name="section_accommodations">Acomodações nesta prova</string>
+    <string name="accommodations_intro">Solicitado não é o mesmo que deferido: só marque deferida quando a banca confirmar.</string>
+    <string name="accommodations_empty">Nenhuma acomodação marcada ainda.</string>
+    <string name="accommodation_approved">✓ Deferida</string>
+    <string name="accommodation_requested">○ Solicitada, aguardando confirmação</string>
+    <string name="accommodation_back_to_requested">Voltar para solicitada</string>
+    <string name="accommodation_mark_approved">Marcar como deferida</string>
+    <string name="accommodation_other">Outra acomodação</string>
+    <string name="accommodation_add">Adicionar acomodação</string>
+    <string name="accommodation_add_from_catalog">Adicionar do catálogo</string>
+    <string name="accommodation_catalog_empty">Todas as acomodações do catálogo já estão nesta prova.</string>
+    <string name="card_open">Abrir cartão de acomodações</string>
+    <string name="section_exam_notes">Notas da prova</string>
+    <string name="exam_edit">Editar prova</string>
+    <string name="exam_archive">Arquivar prova</string>
+    <string name="exam_restore">Restaurar prova</string>
+    <string name="exam_delete">Apagar prova</string>
+    <string name="exam_delete_title">Apagar esta prova?</string>
+    <string name="exam_delete_text">A prova, os prazos e as acomodações dela serão apagados deste aparelho. Isso não desfaz inscrição nem pedido na banca.</string>
+    <string name="exam_delete_documents">Apagar também os documentos ligados a esta prova</string>
+
+    <!-- Formulário de prazo -->
+    <string name="field_deadline_title">O que precisa ser feito? *</string>
+    <string name="field_due_date">Data limite</string>
+    <string name="field_due_date_support">Sem data, não gera lembrete.</string>
+    <string name="field_due_time">Hora limite</string>
+    <string name="field_status">Status</string>
+    <string name="deadline_rejected_note">Registrado como indeferido. Confira no edital se cabe recurso e qual é o prazo.</string>
+    <string name="field_reminders">Lembretes locais (aproximados)</string>
+    <string name="reminder_h2_needs_time">“2 horas antes” só funciona com hora limite preenchida.</string>
+    <string name="field_source">Fonte conferida</string>
+    <string name="field_source_support">Ex.: Edital, item 6.2 — conferido hoje.</string>
+    <string name="deadline_save">Salvar prazo</string>
+    <string name="error_deadline_title">Descreva o prazo em poucas palavras.</string>
+    <string name="error_deadline_time">Confira a hora. Use hh:mm, por exemplo 23:59.</string>
+    <string name="deadline_delete_title">Excluir este prazo?</string>
+    <string name="deadline_delete_text">O prazo e os lembretes dele serão apagados deste aparelho. Você pode desfazer logo depois.</string>
+    <string name="deadline_delete_confirm">Excluir</string>
+
+    <!-- Data/hora -->
+    <string name="date_pick">Escolher data</string>
+    <string name="date_clear">Limpar data</string>
+    <string name="date_none">Sem data</string>
+    <string name="date_format_hint">dd/mm/aaaa</string>
+    <string name="time_pick">Escolher hora</string>
+    <string name="time_clear">Limpar hora</string>
+    <string name="time_none">Sem hora</string>
+    <string name="time_format_hint">hh:mm</string>
+    <string name="date_confirm">Confirmar</string>
+
+    <!-- Cartão -->
+    <string name="card_picker_empty">Cadastre uma prova primeiro. O cartão mostra as acomodações solicitadas e deferidas daquela prova.</string>
+    <string name="card_picker_intro">Escolha a prova do cartão:</string>
+    <string name="card_heading">Pedido de atendimento</string>
+    <string name="card_name">Nome: %1$s</string>
+    <string name="card_exam">Concurso: %1$s</string>
+    <string name="card_place">Local/sala: %1$s</string>
+    <string name="card_approved_title">Acomodações deferidas</string>
+    <string name="card_requested_title">Acomodações solicitadas, aguardando confirmação</string>
+    <string name="card_bullet">• %1$s</string>
+    <string name="card_empty">Nenhuma acomodação marcada. Volte à prova e escolha o que você solicitou ou o que foi deferido.</string>
+    <string name="card_thanks">Obrigado(a).</string>
+    <string name="card_text_smaller">Texto menor</string>
+    <string name="card_text_bigger">Texto maior</string>
+    <string name="card_brightness">Aumentar brilho</string>
+    <string name="card_share_text">Compartilhar texto</string>
+    <string name="card_share_chooser">Compartilhar cartão</string>
+    <string name="card_share_header">Prova Acessível — pedido de atendimento</string>
+    <string name="card_share_approved">Acomodações deferidas: %1$s</string>
+    <string name="card_share_requested">Acomodações solicitadas: %1$s</string>
+    <string name="card_share_none">nenhuma registrada</string>
+    <string name="card_share_footer">Confira sempre o deferimento oficial da banca.</string>
+    <string name="card_emergency_contact">Contato de emergência: %1$s</string>
+
+    <!-- Perfil -->
+    <string name="profile_intro">Você pode preencher só o que quiser mostrar no cartão. Nada sai do aparelho.</string>
+    <string name="field_display_name">Como quer aparecer no cartão?</string>
+    <string name="field_card_phrase">Frase para a equipe da prova</string>
+    <string name="field_card_phrase_support">Vazio usa a frase padrão do cartão.</string>
+    <string name="field_emergency_name">Contato de emergência (nome)</string>
+    <string name="field_emergency_phone">Contato de emergência (telefone)</string>
+    <string name="reminders_title">Lembretes locais</string>
+    <string name="reminders_text">Funcionam sem internet. É um lembrete aproximado neste aparelho: pode atrasar conforme a economia de bateria. Sem lembrete, os prazos aparecem no início.</string>
+    <string name="reminders_toggle_description">Ativar lembretes locais</string>
+    <string name="notifications_denied">As notificações estão desligadas para este app. Os prazos continuam aparecendo no Início. Para ativar, abra as configurações do aparelho.</string>
+    <string name="notifications_open_settings">Abrir configurações do app</string>
+    <string name="profile_save">Salvar perfil</string>
+    <string name="profile_saved">Perfil salvo neste aparelho.</string>
+    <string name="section_usual_accommodations">Acomodações que costuma pedir</string>
+    <string name="usual_accommodations_text">Provas novas herdam esta lista como “solicitadas”. Mudar aqui não altera provas já criadas.</string>
+    <string name="accommodation_rename">Renomear</string>
+    <string name="accommodation_rename_title">Renomear acomodação</string>
+    <plurals name="accommodation_rename_warning">
+        <item quantity="one">Este nome aparece em %1$d prova. Renomear muda o nome nela também.</item>
+        <item quantity="other">Este nome aparece em %1$d provas. Renomear muda o nome nelas também.</item>
+    </plurals>
+    <string name="accommodation_delete_in_use">Esta acomodação está em uso em uma prova e não pode ser apagada do catálogo. Remova dela primeiro.</string>
+    <string name="section_about">Sobre e privacidade</string>
+    <string name="about_text">Prova Acessível — software livre (GPL-3.0-or-later). Sem conta, sem nuvem, sem anúncios e sem permissão de internet. O app não lê o edital, não envia documentos à banca, não garante atendimento ou tempo adicional e não substitui as regras do edital. Se você trocar ou perder o celular sem exportação manual, os dados deste app são apagados.</string>
 </resources>
