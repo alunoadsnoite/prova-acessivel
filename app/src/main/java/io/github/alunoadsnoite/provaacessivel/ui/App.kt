@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
@@ -15,6 +16,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -42,7 +44,9 @@ import io.github.alunoadsnoite.provaacessivel.ui.exams.TemplatePickerScreen
 import io.github.alunoadsnoite.provaacessivel.ui.home.HomeScreen
 import io.github.alunoadsnoite.provaacessivel.ui.navigation.Screen
 import io.github.alunoadsnoite.provaacessivel.ui.navigation.isTopLevel
+import io.github.alunoadsnoite.provaacessivel.ui.components.RainbowStrip
 import io.github.alunoadsnoite.provaacessivel.ui.profile.ProfileScreen
+import io.github.alunoadsnoite.provaacessivel.ui.theme.TeaFamilyBrand
 import kotlinx.coroutines.launch
 
 data class DeepLink(val examId: Long, val deadlineId: Long? = null)
@@ -107,7 +111,13 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
             if (screen !is Screen.AccommodationCard) {
-                TopAppBar(title = {
+                Column {
+                TopAppBar(
+                    colors = TopAppBarDefaults.topAppBarColors(
+                        containerColor = TeaFamilyBrand.Navy,
+                        titleContentColor = TeaFamilyBrand.OnNavy
+                    ),
+                    title = {
                     Text(
                         stringResource(
                             when (screen) {
@@ -130,46 +140,86 @@ fun ProvaAcessivelApp(container: AppContainer, deepLink: DeepLink? = null) {
                             }
                         )
                     )
-                })
+                    })
+                RainbowStrip()
+                }
             }
         },
         bottomBar = {
             if (screen.isTopLevel) {
-                NavigationBar {
+                NavigationBar(
+                    containerColor = TeaFamilyBrand.Navy,
+                    contentColor = TeaFamilyBrand.OnNavy
+                ) {
                     NavigationBarItem(
                         selected = screen == Screen.Home,
                         onClick = { goTopLevel(Screen.Home) },
                         icon = { Text("⌂", fontSize = 20.sp, modifier = Modifier.clearAndSetSemantics {}) },
                         label = { Text(stringResource(R.string.nav_home)) },
-                        modifier = Modifier.heightIn(min = 56.dp)
+                        modifier = Modifier.heightIn(min = 64.dp),
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = TeaFamilyBrand.OnNavy,
+                            selectedTextColor = TeaFamilyBrand.OnNavy,
+                            unselectedIconColor = TeaFamilyBrand.OnNavyMuted,
+                            unselectedTextColor = TeaFamilyBrand.OnNavyMuted,
+                            indicatorColor = TeaFamilyBrand.NavIndicator
+                        )
                     )
                     NavigationBarItem(
                         selected = screen == Screen.Exams,
                         onClick = { goTopLevel(Screen.Exams) },
                         icon = { Text("☰", fontSize = 20.sp, modifier = Modifier.clearAndSetSemantics {}) },
                         label = { Text(stringResource(R.string.nav_exams)) },
-                        modifier = Modifier.heightIn(min = 56.dp)
+                        modifier = Modifier.heightIn(min = 64.dp),
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = TeaFamilyBrand.OnNavy,
+                            selectedTextColor = TeaFamilyBrand.OnNavy,
+                            unselectedIconColor = TeaFamilyBrand.OnNavyMuted,
+                            unselectedTextColor = TeaFamilyBrand.OnNavyMuted,
+                            indicatorColor = TeaFamilyBrand.NavIndicator
+                        )
                     )
                     NavigationBarItem(
                         selected = screen == Screen.Documents,
                         onClick = { goTopLevel(Screen.Documents) },
                         icon = { Text("▤", fontSize = 20.sp, modifier = Modifier.clearAndSetSemantics {}) },
                         label = { Text(stringResource(R.string.nav_documents)) },
-                        modifier = Modifier.heightIn(min = 56.dp)
+                        modifier = Modifier.heightIn(min = 64.dp),
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = TeaFamilyBrand.OnNavy,
+                            selectedTextColor = TeaFamilyBrand.OnNavy,
+                            unselectedIconColor = TeaFamilyBrand.OnNavyMuted,
+                            unselectedTextColor = TeaFamilyBrand.OnNavyMuted,
+                            indicatorColor = TeaFamilyBrand.NavIndicator
+                        )
                     )
                     NavigationBarItem(
                         selected = screen == Screen.CardTab,
                         onClick = { goTopLevel(Screen.CardTab) },
                         icon = { Text("▭", fontSize = 20.sp, modifier = Modifier.clearAndSetSemantics {}) },
                         label = { Text(stringResource(R.string.nav_card)) },
-                        modifier = Modifier.heightIn(min = 56.dp)
+                        modifier = Modifier.heightIn(min = 64.dp),
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = TeaFamilyBrand.OnNavy,
+                            selectedTextColor = TeaFamilyBrand.OnNavy,
+                            unselectedIconColor = TeaFamilyBrand.OnNavyMuted,
+                            unselectedTextColor = TeaFamilyBrand.OnNavyMuted,
+                            indicatorColor = TeaFamilyBrand.NavIndicator
+                        )
                     )
                     NavigationBarItem(
                         selected = screen == Screen.Profile,
                         onClick = { goTopLevel(Screen.Profile) },
                         icon = { Text("☺", fontSize = 20.sp, modifier = Modifier.clearAndSetSemantics {}) },
                         label = { Text(stringResource(R.string.nav_profile)) },
-                        modifier = Modifier.heightIn(min = 56.dp)
+                        modifier = Modifier.heightIn(min = 64.dp),
+                        colors = NavigationBarItemDefaults.colors(
+                            selectedIconColor = TeaFamilyBrand.OnNavy,
+                            selectedTextColor = TeaFamilyBrand.OnNavy,
+                            unselectedIconColor = TeaFamilyBrand.OnNavyMuted,
+                            unselectedTextColor = TeaFamilyBrand.OnNavyMuted,
+                            indicatorColor = TeaFamilyBrand.NavIndicator
+                        )
                     )
                 }
             }

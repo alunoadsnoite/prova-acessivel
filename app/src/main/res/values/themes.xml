@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.ProvaAcessivel" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">#FFFFFF</item>
-        <item name="android:statusBarColor">#0B4F8A</item>
+        <item name="android:windowBackground">#F5F8F7</item>
+        <item name="android:statusBarColor">#00026C</item>
+        <item name="android:navigationBarColor">#00026C</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
     </style>
 </resources>
