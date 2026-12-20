@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <paths>
-    <cache-path name="shared" path="shared/" />
+    <!-- Somente temporários do cofre (Marco 3): compartilhar e visualizar. -->
+    <cache-path name="vault-share" path="vault-share/" />
+    <cache-path name="vault-view" path="vault-view/" />
 </paths>

@@ -13,7 +13,7 @@ de aplicação.
 
 O escopo completo do MVP está em [ESCOPO.md](ESCOPO.md).
 
-## Estado atual (0.1.0 — primeira fatia)
+## Estado atual (Marcos 1 e 2 do plano)
 
 Já funciona:
 
@@ -22,11 +22,13 @@ Já funciona:
 - Modelo de 15 prazos do edital (laudo, atendimento, tempo adicional, recurso…) com
   datas preenchidas pela pessoa, status (a fazer / feito / aguardando banca / indeferido)
   e agrupamento vencidos → hoje → próximos → sem data → concluídos.
-- Lembretes locais (WorkManager): 7/3/1 dias antes às 9h, no dia e 2h antes,
-  sem disparar retroativo; negar a notificação não quebra nada.
+- Lembretes locais aproximados neste aparelho (WorkManager): 7/3/1 dias antes
+  às 9h, no dia e 2h antes (com hora), tolerância declarada de até 2h conforme
+  a bateria do aparelho, sem disparar retroativo; negar a notificação não quebra
+  nada — o aviso aparece na tela inicial.
 - Acomodações por prova separando **solicitada** de **deferida**, herdadas do perfil.
 - Cartão de acomodações em tela cheia, texto ajustável, tela acesa, compartilhar
-  como texto ou PDF simples.
+  somente como texto. Solicitado nunca aparece como deferido.
 - Perfil com nome do cartão, frase para a equipe e acomodações frequentes.
 
 Ainda falta do MVP (próximas fatias):
@@ -34,7 +36,7 @@ Ainda falta do MVP (próximas fatias):
 - Cofre de documentos criptografado (laudo, comprovantes) com seletor de arquivos.
 - Plano do dia da prova (trajeto, itens, plano B).
 - Primeira abertura guiada, ajuda/glossário e apagar todos os dados.
-- Seletor de data/hora acessível (hoje a data é digitada em dd/mm/aaaa).
+- Seletor de data/hora acessível com digitação manual em dd/mm/aaaa e HH:mm.
 - Ícone final, capturas e metadados completos para o F-Droid.
 - Biometria e backup manual criptografado (decididos para a v1.1).
 
@@ -52,8 +54,9 @@ Para testar no aparelho: ative a depuração USB ou copie o APK e instale manual
 
 ## Privacidade
 
-Veja [PRIVACY.md](PRIVACY.md). Resumo: nenhum dado sai do aparelho; as únicas
-permissões são notificações (opcional, ao ativar lembretes) e vibração.
+Veja [PRIVACY.md](PRIVACY.md). Resumo: nenhum dado sai do aparelho; as únicas permissões são notificações (opcional, ao ativar lembretes), vibração,
+manter o aparelho acordado para entregar o lembrete e reagendar após reiniciar.
+Sem internet, sem localização e sem acesso a arquivos fora do seletor do Android.
 
 ## Licença
 
