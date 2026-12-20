@@ -185,7 +185,8 @@ Acessibilidade é requisito do projeto, não recurso extra:
 - Texto grande respeitado: o layout acompanha o tamanho de fonte do sistema e
   o cartão de acomodações tem ajuste próprio de tamanho.
 - **Linguagem direta e literal**, sem infantilizar e sem prometer o que o
-  aplicativo não faz. Interface em português brasileiro, com textos
+  aplicativo não faz. Interface em português brasileiro, inglês, espanhol e francês
+  (seletor em Perfil e acomodações; padrão segue o aparelho), com textos
   externalizados em `strings.xml` para tradução futura.
 - Sem animações obrigatórias, sem contagem regressiva piscando e sem punição
   por atraso: prazo vencido é informação, não bronca.

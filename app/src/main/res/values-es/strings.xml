@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prova Acessível</string>
+    <string name="default_card_phrase">Hola, solicité atención especializada en esta oposición. ¿Puede orientarme sobre el aula y los ajustes razonables concedidos, por favor?</string>
+    <string name="notification_channel_name">Plazos</string>
+    <string name="notification_channel_description">Recordatorios locales de los plazos de sus exámenes. Nada sale del dispositivo.</string>
+    <string name="notification_title">Plazo del examen: %1$s</string>
+    <string name="notification_text">%1$s — %2$s, %3$s. Toque para revisar.</string>
+
+    <!-- Abertura / banco incompatível -->
+    <string name="startup_checking">Abriendo Prova Acessível…</string>
+    <string name="startup_incompatible_title">Datos de una versión de prueba antigua</string>
+    <string name="startup_incompatible_text">En este dispositivo hay datos guardados por una versión de prueba anterior de Prova Acessível, en un formato que esta versión no puede leer.\n\nTodavía no se borró nada. Para continuar, es necesario borrar los datos de esta app en este dispositivo y empezar de nuevo. Los exámenes, plazos y perfil registrados en la versión de prueba se perderán.\n\nEsto borra solo los datos de esta app en este dispositivo. No borra la inscripción, la solicitud de atención ni ningún documento fuera de la app.</string>
+    <string name="startup_failed_title">No fue posible abrir la app</string>
+    <string name="startup_failed_text">Algo falló al abrir los datos guardados en este dispositivo. Todavía no se borró nada.\n\nPuede intentarlo de nuevo. Si sigue fallando, borrar los datos de esta app en este dispositivo y empezar de nuevo suele resolverlo. Los exámenes, plazos y perfil registrados aquí se perderán.</string>
+    <string name="startup_retry">Intentar de nuevo</string>
+    <string name="startup_erase">Borrar datos y empezar de nuevo</string>
+    <string name="startup_erase_title">¿Borrar los datos de esta app?</string>
+    <string name="startup_erase_text">Los exámenes, plazos, ajustes y perfil guardados en este dispositivo se borrarán. No se puede deshacer.</string>
+    <string name="startup_erase_confirm">Borrar todo</string>
+    <string name="startup_erasing">Borrando…</string>
+    <string name="startup_erase_failed">No fue posible borrar. Cierre la app e inténtelo de nuevo, o borre los datos de la app en los ajustes del dispositivo.</string>
+
+    <!-- Navegação -->
+    <string name="title_home">Prova Acessível</string>
+    <string name="title_exams">Mis exámenes</string>
+    <string name="title_documents">Documentos</string>
+    <string name="title_card">Tarjeta de ajustes</string>
+    <string name="title_profile">Perfil y ajustes</string>
+    <string name="title_new_exam">Nuevo examen</string>
+    <string name="title_edit_exam">Editar examen</string>
+    <string name="title_template_picker">Plazos para seguir</string>
+    <string name="title_exam_detail">Detalle del examen</string>
+    <string name="title_new_deadline">Nuevo plazo</string>
+    <string name="title_edit_deadline">Editar plazo</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_exams">Exámenes</string>
+    <string name="nav_documents">Documentos</string>
+    <string name="nav_card">Tarjeta</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="loading">Cargando…</string>
+    <string name="back">Volver</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Cerrar</string>
+    <string name="delete">Borrar</string>
+    <string name="remove">Quitar</string>
+    <string name="edit">Editar</string>
+    <string name="understood">Entendido</string>
+    <string name="undo">Deshacer</string>
+
+    <!-- Início -->
+    <string name="home_greeting">Hola, %1$s</string>
+    <string name="home_intro">Organice plazos, informe médico, atención especializada y el día del examen en un solo lugar. La app funciona sin internet y no envía sus documentos a ningún servidor. No lee la convocatoria por usted: revise las fechas en las bases y regístrelas aquí.</string>
+    <string name="home_welcome_title">Antes de empezar</string>
+    <string name="home_welcome_text">Todo queda solo en este dispositivo, sin cuenta y sin nube. Si cambia o pierde el móvil sin exportación manual, los datos de esta app se borran. Revise plazos y requisitos en la convocatoria: la app organiza lo que usted registra y no garantiza que se conceda la solicitud.</string>
+    <string name="home_no_exams_title">Ningún examen registrado todavía</string>
+    <string name="home_no_exams_text">Registre su primer examen y anote los plazos de la convocatoria. La app se lo recordará en este dispositivo, sin internet.</string>
+    <string name="home_first_exam">Registrar primer examen</string>
+    <string name="home_no_deadline_7d">Ningún plazo en los próximos 7 días. Sus exámenes siguen guardados. Revise la convocatoria si alguna fecha cambió.</string>
+    <string name="home_next_deadline">Próximo plazo</string>
+    <string name="home_next_7d">Próximos 7 días</string>
+    <string name="home_active_exams">Mis exámenes activos</string>
+    <string name="home_new_exam">Nuevo examen</string>
+    <string name="home_open_card">Abrir tarjeta de ajustes</string>
+    <string name="home_profile">Perfil y ajustes</string>
+    <string name="exam_done_count">%1$d de %2$d elementos hechos</string>
+    <string name="exam_open">Abrir examen</string>
+    <string name="exam_date_label">Examen: %1$s</string>
+    <string name="exam_date_missing">Fecha del examen no indicada</string>
+    <string name="home_alert_title">Plazos que necesitan atención</string>
+    <plurals name="home_alert">
+        <item quantity="one">%1$d plazo vencido o que vence hoy. Toque para revisar.</item>
+        <item quantity="other">%1$d plazos vencidos o que vencen hoy. Toque para revisar.</item>
+    </plurals>
+
+    <!-- Prazos / status -->
+    <string name="deadline_mark_done">Marcar como hecho</string>
+    <string name="deadline_delete">Eliminar plazo</string>
+    <string name="deadline_deleted">Plazo eliminado.</string>
+    <string name="deadline_no_date">Fecha no indicada</string>
+    <string name="deadline_source">Fuente: %1$s</string>
+    <string name="status_todo">Por hacer</string>
+    <string name="status_done">Hecho</string>
+    <string name="status_waiting">Esperando al tribunal</string>
+    <string name="status_rejected">Denegado</string>
+    <string name="derived_overdue">Vencido</string>
+    <string name="derived_today">Vence hoy</string>
+    <string name="derived_upcoming">Próximo</string>
+    <string name="derived_no_date">Sin fecha</string>
+    <string name="derived_done">Hecho</string>
+    <string name="derived_waiting">Esperando al tribunal</string>
+    <string name="derived_rejected">Denegado — ver reclamación</string>
+    <string name="days_today">vence hoy</string>
+    <string name="days_tomorrow">vence mañana</string>
+    <string name="days_in">vence en %1$d días</string>
+    <string name="days_yesterday">venció ayer</string>
+    <string name="days_ago">venció hace %1$d días</string>
+    <string name="days_no_date">fecha no indicada</string>
+    <string name="offset_d7">7 días antes</string>
+    <string name="offset_d3">3 días antes</string>
+    <string name="offset_d1">1 día antes</string>
+    <string name="offset_day">El mismo día</string>
+    <string name="offset_h2">2 horas antes</string>
+
+    <!-- Lista de provas -->
+    <string name="exams_search_label">Buscar por organismo, puesto o tribunal</string>
+    <string name="exams_filter_active">Activos</string>
+    <string name="exams_filter_archived">Archivados</string>
+    <string name="exams_filter_all">Todos</string>
+    <string name="exams_empty_none">Ningún examen registrado todavía.</string>
+    <string name="exams_empty_search">No se encontró ningún examen para “%1$s”. Revise la escritura o limpie la búsqueda.</string>
+    <string name="exams_empty_archived">Ningún examen archivado.</string>
+    <string name="exams_empty_here">Ningún examen aquí.</string>
+    <string name="exams_clear_search">Limpiar búsqueda</string>
+    <string name="exam_board">Tribunal: %1$s</string>
+    <string name="exam_archived">Archivado</string>
+
+    <!-- Documentos (placeholder Marco 3) -->
+
+    <!-- Formulário de prova -->
+    <string name="exam_form_intro">Revise fechas y requisitos en la convocatoria. La app organiza lo que usted registra.</string>
+    <string name="field_exam_title">Título del examen</string>
+    <string name="field_exam_title_support">Si queda vacío, usa el organismo y el puesto.</string>
+    <string name="field_organization">Organismo u oposición *</string>
+    <string name="field_role">Puesto *</string>
+    <string name="field_board">Entidad examinadora</string>
+    <string name="field_exam_date">Fecha del examen</string>
+    <string name="field_exam_time">Hora del examen</string>
+    <string name="field_city">Ciudad</string>
+    <string name="field_venue">Lugar del examen</string>
+    <string name="field_room">Aula/bloque</string>
+    <string name="field_edital_ref">Referencia de la convocatoria (texto o enlace pegado)</string>
+    <string name="field_edital_ref_support">Solo queda guardado aquí. La app no descarga ni lee la convocatoria.</string>
+    <string name="field_registration">Número de inscripción</string>
+    <string name="field_registration_support">Guarde solo el número de inscripción, si quiere. No guarde contraseñas en esta app.</string>
+    <string name="field_pcd_question">¿Se presenta como persona con discapacidad?</string>
+    <string name="pcd_yes">Sí</string>
+    <string name="pcd_no">No</string>
+    <string name="pcd_unspecified">Prefiero no indicarlo</string>
+    <string name="field_notes">Notas</string>
+    <string name="exam_save">Guardar examen</string>
+    <string name="error_organization">Indique el organismo u oposición.</string>
+    <string name="error_role">Indique el puesto.</string>
+    <string name="error_date">Revise la fecha. Use día, mes y año válidos (dd/mm/aaaa).</string>
+    <string name="error_time">Revise la hora. Use hh:mm, por ejemplo 08:00.</string>
+    <string name="discard_title">¿Descartar cambios?</string>
+    <string name="discard_text">Modificó este formulario y todavía no lo guardó. Si sale ahora, los cambios se perderán.</string>
+    <string name="discard_confirm">Descartar</string>
+    <string name="discard_keep">Seguir editando</string>
+
+    <!-- Modelo de prazos -->
+    <string name="template_intro">Estos son recordatorios comunes. Revise la convocatoria de su examen, desactive lo que no se aplique y complete las fechas después. La app no lee la convocatoria automáticamente.</string>
+    <string name="template_use">Usar estos plazos</string>
+    <string name="template_none">Empezar sin plazos</string>
+
+    <!-- Detalhe da prova -->
+    <string name="exam_place">Lugar: %1$s</string>
+    <string name="exam_room">Aula/bloque: %1$s</string>
+    <string name="exam_archived_note">Este examen está archivado. Recordatorios suspendidos.</string>
+    <string name="section_deadlines">Plazos</string>
+    <string name="deadlines_empty">Ningún plazo registrado. Añada las fechas de la convocatoria para recibir recordatorios locales.</string>
+    <string name="deadline_add">Añadir plazo</string>
+    <string name="section_accommodations">Ajustes en este examen</string>
+    <string name="accommodations_intro">Solicitado no es lo mismo que concedido: marque como concedido solo cuando el tribunal lo confirme.</string>
+    <string name="accommodations_empty">Ningún ajuste marcado todavía.</string>
+    <string name="accommodation_approved">✓ Concedido</string>
+    <string name="accommodation_requested">○ Solicitado, esperando confirmación</string>
+    <string name="accommodation_back_to_requested">Volver a solicitado</string>
+    <string name="accommodation_mark_approved">Marcar como concedido</string>
+    <string name="accommodation_other">Otro ajuste</string>
+    <string name="accommodation_add">Añadir ajuste</string>
+    <string name="accommodation_add_from_catalog">Añadir del catálogo</string>
+    <string name="accommodation_catalog_empty">Todos los ajustes del catálogo ya están en este examen.</string>
+    <string name="card_open">Abrir tarjeta de ajustes</string>
+    <string name="section_exam_notes">Notas del examen</string>
+    <string name="exam_edit">Editar examen</string>
+    <string name="exam_archive">Archivar examen</string>
+    <string name="exam_restore">Restaurar examen</string>
+    <string name="exam_delete">Borrar examen</string>
+    <string name="exam_delete_title">¿Borrar este examen?</string>
+    <string name="exam_delete_text">El examen, sus plazos y sus ajustes se borrarán de este dispositivo. Esto no cancela la inscripción ni la solicitud ante el tribunal.</string>
+    <string name="exam_delete_documents">Borrar también los documentos vinculados a este examen</string>
+
+    <!-- Formulário de prazo -->
+    <string name="field_deadline_title">¿Qué hay que hacer? *</string>
+    <string name="field_due_date">Fecha límite</string>
+    <string name="field_due_date_support">Sin fecha, no genera recordatorio.</string>
+    <string name="field_due_time">Hora límite</string>
+    <string name="field_status">Estado</string>
+    <string name="deadline_rejected_note">Registrado como denegado. Revise en la convocatoria si cabe reclamación y cuál es el plazo.</string>
+    <string name="field_reminders">Recordatorios locales (aproximados)</string>
+    <string name="reminder_h2_needs_time">“2 horas antes” solo funciona con la hora límite completada.</string>
+    <string name="field_source">Fuente revisada</string>
+    <string name="field_source_support">Ej.: Convocatoria, punto 6.2 — revisado hoy.</string>
+    <string name="deadline_save">Guardar plazo</string>
+    <string name="error_deadline_title">Describa el plazo en pocas palabras.</string>
+    <string name="error_deadline_time">Revise la hora. Use hh:mm, por ejemplo 23:59.</string>
+    <string name="deadline_delete_title">¿Eliminar este plazo?</string>
+    <string name="deadline_delete_text">El plazo y sus recordatorios se borrarán de este dispositivo. Puede deshacerlo justo después.</string>
+    <string name="deadline_delete_confirm">Eliminar</string>
+
+    <!-- Data/hora -->
+    <string name="date_pick">Elegir fecha</string>
+    <string name="date_clear">Limpiar fecha</string>
+    <string name="date_none">Sin fecha</string>
+    <string name="date_format_hint">dd/mm/aaaa</string>
+    <string name="time_pick">Elegir hora</string>
+    <string name="time_clear">Limpiar hora</string>
+    <string name="time_none">Sin hora</string>
+    <string name="time_format_hint">hh:mm</string>
+    <string name="date_confirm">Confirmar</string>
+
+    <!-- Cartão -->
+    <string name="card_picker_empty">Registre un examen primero. La tarjeta muestra los ajustes solicitados y concedidos de ese examen.</string>
+    <string name="card_picker_intro">Elija el examen de la tarjeta:</string>
+    <string name="card_heading">Solicitud de atención</string>
+    <string name="card_name">Nombre: %1$s</string>
+    <string name="card_exam">Oposición: %1$s</string>
+    <string name="card_place">Lugar/aula: %1$s</string>
+    <string name="card_approved_title">Ajustes concedidos</string>
+    <string name="card_requested_title">Ajustes solicitados, esperando confirmación</string>
+    <string name="card_bullet">• %1$s</string>
+    <string name="card_empty">Ningún ajuste marcado. Vuelva al examen y elija lo que solicitó o lo que fue concedido.</string>
+    <string name="card_thanks">Gracias.</string>
+    <string name="card_text_smaller">Texto más pequeño</string>
+    <string name="card_text_bigger">Texto más grande</string>
+    <string name="card_brightness">Aumentar brillo</string>
+    <string name="card_share_text">Compartir texto</string>
+    <string name="card_share_chooser">Compartir tarjeta</string>
+    <string name="card_share_header">Prova Acessível — solicitud de atención</string>
+    <string name="card_share_approved">Ajustes concedidos: %1$s</string>
+    <string name="card_share_requested">Ajustes solicitados: %1$s</string>
+    <string name="card_share_none">ninguno registrado</string>
+    <string name="card_share_footer">Revise siempre la concesión oficial del tribunal.</string>
+    <string name="card_emergency_contact">Contacto de emergencia: %1$s</string>
+
+    <!-- Perfil -->
+    <string name="profile_intro">Puede completar solo lo que quiera mostrar en la tarjeta. Nada sale del dispositivo.</string>
+    <string name="field_display_name">¿Cómo quiere aparecer en la tarjeta?</string>
+    <string name="field_card_phrase">Frase para el personal del examen</string>
+    <string name="field_card_phrase_support">Si queda vacía, usa la frase predeterminada de la tarjeta.</string>
+    <string name="field_emergency_name">Contacto de emergencia (nombre)</string>
+    <string name="field_emergency_phone">Contacto de emergencia (teléfono)</string>
+    <string name="reminders_title">Recordatorios locales</string>
+    <string name="reminders_text">Funcionan sin internet. Es un recordatorio aproximado en este dispositivo: puede retrasarse según el ahorro de batería. Sin recordatorio, los plazos aparecen en el inicio.</string>
+    <string name="reminders_toggle_description">Activar recordatorios locales</string>
+    <string name="notifications_denied">Las notificaciones están desactivadas para esta app. Los plazos siguen apareciendo en Inicio. Para activarlas, abra los ajustes del dispositivo.</string>
+    <string name="notifications_open_settings">Abrir ajustes de la app</string>
+    <string name="profile_save">Guardar perfil</string>
+    <string name="profile_saved">Perfil guardado en este dispositivo.</string>
+    <string name="section_usual_accommodations">Ajustes que suele solicitar</string>
+    <string name="usual_accommodations_text">Los exámenes nuevos heredan esta lista como “solicitados”. Cambiar aquí no modifica los exámenes ya creados.</string>
+    <string name="accommodation_rename">Renombrar</string>
+    <string name="accommodation_rename_title">Renombrar ajuste</string>
+    <plurals name="accommodation_rename_warning">
+        <item quantity="one">Este nombre aparece en %1$d examen. Renombrarlo cambia el nombre allí también.</item>
+        <item quantity="other">Este nombre aparece en %1$d exámenes. Renombrarlo cambia el nombre allí también.</item>
+    </plurals>
+    <string name="accommodation_delete_in_use">Este ajuste está en uso en un examen y no puede borrarse del catálogo. Quítelo de allí primero.</string>
+    <string name="section_about">Acerca de y privacidad</string>
+    <string name="about_text">Prova Acessível — software libre (GPL-3.0-or-later). Sin cuenta, sin nube, sin anuncios y sin permiso de internet. La app no lee la convocatoria, no envía documentos al tribunal, no garantiza atención ni tiempo adicional y no sustituye las reglas de la convocatoria. Si cambia o pierde el móvil sin exportación manual, los datos de esta app se borran.</string>
+
+    <!-- Plano do dia (Marco 4) -->
+    <string name="title_day_plan">Plan del día del examen</string>
+    <string name="day_plan_open">Plan del día del examen</string>
+    <string name="day_plan_intro">Prepare el día del examen con calma: qué llevar, trayecto, llegada y plan B. Revise en la convocatoria qué está permitido llevar. La app no tiene mapa ni ubicación: la dirección y la ruta son las que usted registre.</string>
+    <string name="day_plan_progress">%1$d de %2$d elementos hechos</string>
+    <string name="day_plan_section_times">Horarios y trayecto</string>
+    <string name="day_plan_departure">Hora de salir</string>
+    <string name="day_plan_arrival">Hora objetivo de llegada</string>
+    <string name="day_plan_transport">Trayecto y medio de transporte</string>
+    <string name="day_plan_transport_support">Dirección pegada, autobús, viaje compartido, ruta alternativa.</string>
+    <string name="day_plan_venue">Llegada: dónde esperar</string>
+    <string name="day_plan_venue_support">Lugar más tranquilo, baño, con quién hablar si algo sale mal.</string>
+    <string name="day_plan_sensory">Durante el examen</string>
+    <string name="day_plan_sensory_support">Cómo pedir ayuda al personal de vigilancia, pausa si está prevista, qué hacer si el ruido o la luz molestan.</string>
+    <string name="day_plan_plan_b">Plan B</string>
+    <string name="day_plan_plan_b_support">Transporte alternativo, contacto de emergencia, frase preparada para pedir ayuda.</string>
+    <string name="day_plan_after">Después del examen</string>
+    <string name="day_plan_after_support">Cómo fue, qué guardar y plazo de reclamación.</string>
+    <string name="day_plan_save">Guardar plan</string>
+    <string name="day_plan_saved">Plan guardado en este dispositivo.</string>
+    <string name="day_plan_checklist">Lista de verificación del día</string>
+    <string name="day_plan_checklist_intro">Marque lo que ya hizo. Desactive lo que no se aplique a este examen; lo desactivado no cuenta como pendiente.</string>
+    <string name="day_section_before">Antes de salir — cosas para llevar</string>
+    <string name="day_section_travel">Trayecto</string>
+    <string name="day_section_arrival">Llegada</string>
+    <string name="day_section_during">Durante el examen</string>
+    <string name="day_section_after">Después del examen</string>
+    <string name="day_item_done">Hecho</string>
+    <string name="day_item_not_done">No hecho</string>
+    <string name="day_item_disabled">Desactivado para este examen</string>
+    <string name="day_item_disable">Desactivar</string>
+    <string name="day_item_enable">Activar</string>
+    <string name="day_item_delete">Borrar elemento</string>
+    <string name="day_item_new">Nuevo elemento de la lista</string>
+    <string name="day_item_section">Sección del nuevo elemento</string>
+    <string name="day_item_add">Añadir elemento</string>
+    <string name="day_plan_reset">Desmarcar todos los elementos</string>
+    <string name="day_plan_share">Compartir plan en texto</string>
+    <string name="day_plan_share_chooser">Compartir plan del día</string>
+
+    <!-- Cofre de documentos (Marco 3) -->
+    <string name="title_document_detail">Documento</string>
+    <string name="title_document_add">Añadir documento</string>
+    <string name="documents_intro">Guarde copias del informe médico, comprobante de inscripción y resolución de concesión en este dispositivo, cifradas. Nada se envía a internet y la app no envía documentos al tribunal.</string>
+    <string name="documents_original_warning">La copia en el móvil ayuda a organizarse. Lleve el documento original exigido por el tribunal.</string>
+    <string name="documents_loss_warning">Sus datos quedan solo en este dispositivo. Si cambia de móvil o borra la app sin exportar, los exámenes, plazos y documentos guardados se perderán.</string>
+    <string name="documents_empty_title">Ningún documento guardado</string>
+    <string name="documents_empty_text">Guarde copias del informe médico, comprobante de inscripción y resolución de concesión en este dispositivo. Nada se envía a internet.</string>
+    <string name="documents_add">Añadir documento</string>
+    <string name="documents_search">Buscar por nombre</string>
+    <string name="documents_search_empty">No se encontró ningún documento para esta búsqueda y filtro.</string>
+    <string name="documents_filter_all">Todos</string>
+    <string name="documents_pick_file">Elegir archivo</string>
+    <string name="documents_pick_hint">PDF, imagen JPEG o PNG, hasta 25 MB. El archivo se copia y se cifra en este dispositivo; el original fuera de la app no cambia.</string>
+    <string name="document_name">Nombre del documento</string>
+    <string name="document_category">Categoría</string>
+    <string name="document_exam">Examen vinculado</string>
+    <string name="document_exam_none">Sin examen vinculado</string>
+    <string name="document_issued">Fecha de emisión (opcional)</string>
+    <string name="document_expires">Validez (opcional)</string>
+    <string name="document_notes">Notas (opcional)</string>
+    <string name="document_notes_support">No guarde contraseñas en esta app.</string>
+    <string name="document_save_import">Guardar en la caja fuerte</string>
+    <string name="document_save_edit">Guardar datos</string>
+    <string name="document_importing">Guardando y cifrando…</string>
+    <string name="document_imported">Documento guardado en la caja fuerte de este dispositivo.</string>
+    <string name="document_saved">Datos del documento guardados.</string>
+    <string name="document_name_required">Indique un nombre para el documento.</string>
+    <string name="document_open">Abrir documento</string>
+    <string name="document_edit_data">Editar datos</string>
+    <string name="document_share">Compartir</string>
+    <string name="document_delete">Eliminar copia</string>
+    <string name="document_share_title">¿Compartir este documento?</string>
+    <string name="document_share_text">El archivo saldrá de la caja fuerte y se entregará a la aplicación que elija. Revise el destinatario antes de enviar.</string>
+    <string name="document_share_confirm">Elegir aplicación</string>
+    <string name="document_share_chooser">Compartir documento</string>
+    <string name="document_delete_title">¿Eliminar esta copia?</string>
+    <string name="document_delete_text">Solo se borrará la copia guardada en esta app. El archivo original fuera de la app no se modificará.</string>
+    <string name="document_delete_confirm">Eliminar copia</string>
+    <string name="document_deleted">Copia eliminada de este dispositivo.</string>
+    <string name="document_type_pdf">PDF</string>
+    <string name="document_type_image">Imagen</string>
+    <string name="document_size_kb">%1$d KB</string>
+    <string name="document_size_mb">%1$s MB</string>
+    <string name="document_imported_at">Guardado el %1$s</string>
+    <string name="document_issued_at">Emitido el %1$s</string>
+    <string name="document_expires_at">Validez: %1$s</string>
+    <string name="document_expired">La validez indicada venció el %1$s. Revise si el tribunal acepta este documento o si hay que emitir otro.</string>
+    <string name="document_linked_exam">Examen: %1$s</string>
+    <string name="document_preview_image">Imagen del documento %1$s</string>
+    <string name="document_pdf_page">Página %1$d de %2$d del documento</string>
+    <string name="document_pdf_prev">Página anterior</string>
+    <string name="document_pdf_next">Página siguiente</string>
+    <string name="document_loading_preview">Abriendo documento…</string>
+    <string name="document_category_laudo">Informe médico</string>
+    <string name="document_category_identity">Documento de identidad</string>
+    <string name="document_category_ciptea">CIPTEA/tarjeta</string>
+    <string name="document_category_registration">Comprobante de inscripción</string>
+    <string name="document_category_accommodation_request">Solicitud de atención</string>
+    <string name="document_category_decision">Concesión/denegación</string>
+    <string name="document_category_exam_location_card">Tarjeta de lugar de examen</string>
+    <string name="document_category_other">Otro</string>
+    <string name="vault_error_unsupported">Este tipo de archivo no se acepta aquí. Elija un PDF o una imagen JPEG o PNG.</string>
+    <string name="vault_error_too_large">Este archivo es mayor que 25 MB. Elija una copia más pequeña o divida el documento.</string>
+    <string name="vault_error_open">No fue posible abrir este documento en este dispositivo. La copia sigue guardada; si el problema se repite, importe el documento de nuevo.</string>
+    <string name="vault_error_import">No fue posible guardar el documento. No se mantuvo ninguna copia incompleta. Inténtelo de nuevo.</string>
+    <string name="section_documents">Documentos de este examen</string>
+    <string name="exam_documents_empty">Ningún documento vinculado a este examen. Vincúlelo en la pestaña Documentos, al añadir o editar un documento.</string>
+    <!-- Idioma -->
+    <string name="section_language">Idioma</string>
+    <string name="language_text">Elija el idioma de la app. El cambio se aplica de inmediato y queda guardado en este dispositivo. Los textos que usted escribió y los nombres ya registrados no se traducen.</string>
+    <string name="language_system">Seguir el idioma del dispositivo</string>
+    <string name="language_portuguese">Português (Brasil)</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_french">Français</string>
+
+</resources>

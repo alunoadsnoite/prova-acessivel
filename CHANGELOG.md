@@ -1,5 +1,13 @@
 # Changelog
 
+## Idiomas — português, inglês, espanhol e francês
+
+- Seletor de idioma em Perfil e acomodações: seguir o idioma do aparelho
+  (padrão), Português (Brasil), English, Español ou Français. A troca vale
+  na hora, fica guardada neste aparelho e vale também para as notificações
+  de prazo. Textos escritos pela pessoa e nomes já cadastrados não são
+  traduzidos.
+
 ## Marco 3 — Cofre de documentos criptografado
 
 - Importação pelo seletor de arquivos do Android (PDF, JPEG ou PNG, até

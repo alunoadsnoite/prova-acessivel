@@ -368,4 +368,13 @@
     <string name="vault_error_import">Não foi possível guardar o documento. Nenhuma cópia incompleta foi mantida. Tente novamente.</string>
     <string name="section_documents">Documentos desta prova</string>
     <string name="exam_documents_empty">Nenhum documento vinculado a esta prova. Vincule na aba Documentos, ao adicionar ou editar um documento.</string>
+    <!-- Idioma -->
+    <string name="section_language">Idioma</string>
+    <string name="language_text">Escolha o idioma do app. A troca vale na hora e fica guardada neste aparelho. Textos que você escreveu e nomes já cadastrados não são traduzidos.</string>
+    <string name="language_system">Seguir o idioma do aparelho</string>
+    <string name="language_portuguese">Português (Brasil)</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_french">Français</string>
+
 </resources>

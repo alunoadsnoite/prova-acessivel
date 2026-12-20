@@ -1,5 +1,6 @@
 package io.github.alunoadsnoite.provaacessivel
 
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -12,15 +13,31 @@ import io.github.alunoadsnoite.provaacessivel.ui.ProvaAcessivelApp
 import io.github.alunoadsnoite.provaacessivel.ui.startup.StartupBlockedScreen
 import io.github.alunoadsnoite.provaacessivel.ui.startup.StartupCheckingScreen
 import io.github.alunoadsnoite.provaacessivel.ui.theme.ProvaAcessivelTheme
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import androidx.lifecycle.lifecycleScope
 
 class MainActivity : ComponentActivity() {
 
     private val deepLinkState = mutableStateOf<DeepLink?>(null)
 
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(newBase.inAppLanguage())
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         deepLinkState.value = deepLinkFrom(intent)
         val container = (application as ProvaAcessivelApplication).container
+        // DataStore é a fonte da verdade; se o espelho síncrono divergir
+        // (ex.: dados restaurados), alinha e recria já no idioma certo.
+        lifecycleScope.launch {
+            val chosen = container.preferences.preferences.first().language
+            if (chosen != LanguageMirror.read(this@MainActivity)) {
+                LanguageMirror.write(this@MainActivity, chosen)
+                recreate()
+            }
+        }
         setContent {
             ProvaAcessivelTheme {
                 val startupState by container.startupState.collectAsState()

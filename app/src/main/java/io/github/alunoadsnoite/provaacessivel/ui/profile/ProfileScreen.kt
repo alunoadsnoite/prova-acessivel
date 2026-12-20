@@ -1,5 +1,6 @@
 package io.github.alunoadsnoite.provaacessivel.ui.profile
 
+import android.app.Activity
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -9,6 +10,8 @@ import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -19,6 +22,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -35,11 +39,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import io.github.alunoadsnoite.provaacessivel.AppContainer
+import io.github.alunoadsnoite.provaacessivel.AppLanguage
 import io.github.alunoadsnoite.provaacessivel.R
 import io.github.alunoadsnoite.provaacessivel.data.local.entity.AccommodationEntity
 import io.github.alunoadsnoite.provaacessivel.ui.components.BigButton
@@ -161,6 +167,46 @@ fun ProfileScreen(container: AppContainer) {
         }
         if (savedMessage != null) {
             Text(stringResource(R.string.profile_saved))
+        }
+
+
+        Spacer(Modifier.height(8.dp))
+        SectionTitle(stringResource(R.string.section_language))
+        Text(stringResource(R.string.language_text))
+        Column(Modifier.selectableGroup()) {
+            val currentLanguage = preferences?.language ?: AppLanguage.SYSTEM
+            listOf(
+                AppLanguage.SYSTEM to R.string.language_system,
+                AppLanguage.PORTUGUESE to R.string.language_portuguese,
+                AppLanguage.ENGLISH to R.string.language_english,
+                AppLanguage.SPANISH to R.string.language_spanish,
+                AppLanguage.FRENCH to R.string.language_french
+            ).forEach { (language, labelRes) ->
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 56.dp)
+                        .selectable(
+                            selected = currentLanguage == language,
+                            role = Role.RadioButton
+                        ) {
+                            if (currentLanguage != language) {
+                                scope.launch {
+                                    container.preferences.setLanguage(language)
+                                    (context as? Activity)?.recreate()
+                                }
+                            }
+                        },
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    RadioButton(
+                        selected = currentLanguage == language,
+                        onClick = null,
+                        modifier = Modifier.size(48.dp)
+                    )
+                    Text(stringResource(labelRes), Modifier.weight(1f))
+                }
+            }
         }
 
         Spacer(Modifier.height(8.dp))

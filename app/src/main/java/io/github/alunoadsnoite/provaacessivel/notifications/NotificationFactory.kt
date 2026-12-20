@@ -9,6 +9,7 @@ import android.content.Intent
 import androidx.core.app.NotificationCompat
 import io.github.alunoadsnoite.provaacessivel.MainActivity
 import io.github.alunoadsnoite.provaacessivel.R
+import io.github.alunoadsnoite.provaacessivel.inAppLanguage
 import io.github.alunoadsnoite.provaacessivel.data.local.entity.DeadlineEntity
 import io.github.alunoadsnoite.provaacessivel.data.local.entity.ExamEntity
 import io.github.alunoadsnoite.provaacessivel.domain.deadline.daysUntilDue
@@ -19,7 +20,8 @@ object NotificationFactory {
 
     const val CHANNEL_ID = "prazos"
 
-    fun ensureChannel(context: Context) {
+    fun ensureChannel(rawContext: Context) {
+        val context = rawContext.inAppLanguage()
         val manager = context.getSystemService(NotificationManager::class.java)
         val channel = NotificationChannel(
             CHANNEL_ID,
@@ -32,11 +34,12 @@ object NotificationFactory {
     }
 
     fun build(
-        context: Context,
+        rawContext: Context,
         exam: ExamEntity,
         deadline: DeadlineEntity,
         now: Instant
     ): Notification {
+        val context = rawContext.inAppLanguage()
         ensureChannel(context)
         val days = daysUntilDue(deadline, now)
         val daysText = when {

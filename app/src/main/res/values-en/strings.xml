@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prova Acessível</string>
+    <string name="default_card_phrase">Hello, I requested specialized assistance for this public exam. Could you please tell me where my room is and which accommodations were approved?</string>
+    <string name="notification_channel_name">Deadlines</string>
+    <string name="notification_channel_description">Local reminders for your exam deadlines. Nothing leaves this device.</string>
+    <string name="notification_title">Exam deadline: %1$s</string>
+    <string name="notification_text">%1$s — %2$s, %3$s. Tap to check.</string>
+
+    <!-- Startup / incompatible database -->
+    <string name="startup_checking">Opening Prova Acessível…</string>
+    <string name="startup_incompatible_title">Data from an old test version</string>
+    <string name="startup_incompatible_text">This device has data saved by an earlier test version of Prova Acessível, in a format this version cannot read.\n\nNothing has been deleted yet. To continue, you need to delete the data of this app on this device and start again. Exams, deadlines, and profile saved in the test version will be lost.\n\nThis deletes only the data of this app on this device. It does not delete your registration, your request for specialized assistance, or any document outside the app.</string>
+    <string name="startup_failed_title">The app could not be opened</string>
+    <string name="startup_failed_text">Something failed while opening the data saved on this device. Nothing has been deleted yet.\n\nYou can try again. If it keeps failing, deleting the data of this app on this device and starting again usually fixes it. Exams, deadlines, and profile saved here will be lost.</string>
+    <string name="startup_retry">Try again</string>
+    <string name="startup_erase">Delete data and start again</string>
+    <string name="startup_erase_title">Delete the data of this app?</string>
+    <string name="startup_erase_text">Exams, deadlines, accommodations, and profile saved on this device will be deleted. This cannot be undone.</string>
+    <string name="startup_erase_confirm">Delete everything</string>
+    <string name="startup_erasing">Deleting…</string>
+    <string name="startup_erase_failed">It could not be deleted. Close the app and try again, or delete the app data in the device settings.</string>
+
+    <!-- Navigation -->
+    <string name="title_home">Prova Acessível</string>
+    <string name="title_exams">My exams</string>
+    <string name="title_documents">Documents</string>
+    <string name="title_card">Accommodation card</string>
+    <string name="title_profile">Profile and accommodations</string>
+    <string name="title_new_exam">New exam</string>
+    <string name="title_edit_exam">Edit exam</string>
+    <string name="title_template_picker">Deadlines to track</string>
+    <string name="title_exam_detail">Exam details</string>
+    <string name="title_new_deadline">New deadline</string>
+    <string name="title_edit_deadline">Edit deadline</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_documents">Documents</string>
+    <string name="nav_card">Card</string>
+    <string name="nav_profile">Profile</string>
+    <string name="loading">Loading…</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="remove">Remove</string>
+    <string name="edit">Edit</string>
+    <string name="understood">Got it</string>
+    <string name="undo">Undo</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hello, %1$s</string>
+    <string name="home_intro">Organize deadlines, your medical report, specialized assistance, and exam day in one place. The app works without internet and does not send your documents to any server. It does not read the official exam notice for you: check the dates in the official exam notice and enter them here.</string>
+    <string name="home_welcome_title">Before you start</string>
+    <string name="home_welcome_text">Everything stays only on this device, with no account and no cloud. If you change or lose your phone without a manual export, the data in this app will be deleted. Check deadlines and requirements in the official exam notice: the app organizes what you enter and does not guarantee approval.</string>
+    <string name="home_no_exams_title">No exam added yet</string>
+    <string name="home_no_exams_text">Add your first exam and enter the deadlines from the official exam notice. The app reminds you on this device, without internet.</string>
+    <string name="home_first_exam">Add first exam</string>
+    <string name="home_no_deadline_7d">No deadlines in the next 7 days. Your exams are still saved. Check the official exam notice if any date has changed.</string>
+    <string name="home_next_deadline">Next deadline</string>
+    <string name="home_next_7d">Next 7 days</string>
+    <string name="home_active_exams">My active exams</string>
+    <string name="home_new_exam">New exam</string>
+    <string name="home_open_card">Open accommodation card</string>
+    <string name="home_profile">Profile and accommodations</string>
+    <string name="exam_done_count">%1$d of %2$d items done</string>
+    <string name="exam_open">Open exam</string>
+    <string name="exam_date_label">Exam: %1$s</string>
+    <string name="exam_date_missing">Exam date not provided</string>
+    <string name="home_alert_title">Deadlines that need attention</string>
+    <plurals name="home_alert">
+        <item quantity="one">%1$d deadline is overdue or due today. Tap to check.</item>
+        <item quantity="other">%1$d deadlines are overdue or due today. Tap to check.</item>
+    </plurals>
+
+    <!-- Deadlines / status -->
+    <string name="deadline_mark_done">Mark as done</string>
+    <string name="deadline_delete">Delete deadline</string>
+    <string name="deadline_deleted">Deadline deleted.</string>
+    <string name="deadline_no_date">Date not provided</string>
+    <string name="deadline_source">Source: %1$s</string>
+    <string name="status_todo">To do</string>
+    <string name="status_done">Done</string>
+    <string name="status_waiting">Waiting for the exam board</string>
+    <string name="status_rejected">Denied</string>
+    <string name="derived_overdue">Overdue</string>
+    <string name="derived_today">Due today</string>
+    <string name="derived_upcoming">Upcoming</string>
+    <string name="derived_no_date">No date</string>
+    <string name="derived_done">Done</string>
+    <string name="derived_waiting">Waiting for the exam board</string>
+    <string name="derived_rejected">Denied — see appeal</string>
+    <string name="days_today">due today</string>
+    <string name="days_tomorrow">due tomorrow</string>
+    <string name="days_in">due in %1$d days</string>
+    <string name="days_yesterday">was due yesterday</string>
+    <string name="days_ago">was due %1$d days ago</string>
+    <string name="days_no_date">date not provided</string>
+    <string name="offset_d7">7 days before</string>
+    <string name="offset_d3">3 days before</string>
+    <string name="offset_d1">1 day before</string>
+    <string name="offset_day">On the day</string>
+    <string name="offset_h2">2 hours before</string>
+
+    <!-- Exam list -->
+    <string name="exams_search_label">Search by organization, position, or exam board</string>
+    <string name="exams_filter_active">Active</string>
+    <string name="exams_filter_archived">Archived</string>
+    <string name="exams_filter_all">All</string>
+    <string name="exams_empty_none">No exam added yet.</string>
+    <string name="exams_empty_search">No exam found for “%1$s”. Check the spelling or clear the search.</string>
+    <string name="exams_empty_archived">No archived exams.</string>
+    <string name="exams_empty_here">No exams here.</string>
+    <string name="exams_clear_search">Clear search</string>
+    <string name="exam_board">Exam board: %1$s</string>
+    <string name="exam_archived">Archived</string>
+
+    <!-- Documents (Milestone 3 placeholder) -->
+
+    <!-- Exam form -->
+    <string name="exam_form_intro">Check dates and requirements in the official exam notice. The app organizes what you enter.</string>
+    <string name="field_exam_title">Exam title</string>
+    <string name="field_exam_title_support">If empty, the organization and position are used.</string>
+    <string name="field_organization">Organization or public exam *</string>
+    <string name="field_role">Position *</string>
+    <string name="field_board">Exam board</string>
+    <string name="field_exam_date">Exam date</string>
+    <string name="field_exam_time">Exam time</string>
+    <string name="field_city">City</string>
+    <string name="field_venue">Exam location</string>
+    <string name="field_room">Room/block</string>
+    <string name="field_edital_ref">Official exam notice reference (pasted text or link)</string>
+    <string name="field_edital_ref_support">It is only saved here. The app does not download or read the official exam notice.</string>
+    <string name="field_registration">Registration number</string>
+    <string name="field_registration_support">Save only the registration number, if you want. Do not save a password in this app.</string>
+    <string name="field_pcd_question">Are you applying as a person with a disability?</string>
+    <string name="pcd_yes">Yes</string>
+    <string name="pcd_no">No</string>
+    <string name="pcd_unspecified">I prefer not to say</string>
+    <string name="field_notes">Notes</string>
+    <string name="exam_save">Save exam</string>
+    <string name="error_organization">Enter the organization or public exam.</string>
+    <string name="error_role">Enter the position.</string>
+    <string name="error_date">Check the date. Use a valid day, month, and year (dd/mm/yyyy).</string>
+    <string name="error_time">Check the time. Use hh:mm, for example 08:00.</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_text">You changed this form and have not saved yet. If you leave now, the changes will be lost.</string>
+    <string name="discard_confirm">Discard</string>
+    <string name="discard_keep">Keep editing</string>
+
+    <!-- Deadline template -->
+    <string name="template_intro">These are common reminders. Check the official exam notice for your exam, turn off what does not apply, and fill in the dates later. The app does not read the official exam notice automatically.</string>
+    <string name="template_use">Use these deadlines</string>
+    <string name="template_none">Start without deadlines</string>
+
+    <!-- Exam details -->
+    <string name="exam_place">Location: %1$s</string>
+    <string name="exam_room">Room/block: %1$s</string>
+    <string name="exam_archived_note">This exam is archived. Reminders are suspended.</string>
+    <string name="section_deadlines">Deadlines</string>
+    <string name="deadlines_empty">No deadline added. Add the dates from the official exam notice to receive local reminders.</string>
+    <string name="deadline_add">Add deadline</string>
+    <string name="section_accommodations">Accommodations for this exam</string>
+    <string name="accommodations_intro">Requested is not the same as approved: only mark an accommodation as approved when the exam board confirms it.</string>
+    <string name="accommodations_empty">No accommodation marked yet.</string>
+    <string name="accommodation_approved">✓ Approved</string>
+    <string name="accommodation_requested">○ Requested, waiting for confirmation</string>
+    <string name="accommodation_back_to_requested">Move back to requested</string>
+    <string name="accommodation_mark_approved">Mark as approved</string>
+    <string name="accommodation_other">Other accommodation</string>
+    <string name="accommodation_add">Add accommodation</string>
+    <string name="accommodation_add_from_catalog">Add from catalog</string>
+    <string name="accommodation_catalog_empty">All accommodations in the catalog are already in this exam.</string>
+    <string name="card_open">Open accommodation card</string>
+    <string name="section_exam_notes">Exam notes</string>
+    <string name="exam_edit">Edit exam</string>
+    <string name="exam_archive">Archive exam</string>
+    <string name="exam_restore">Restore exam</string>
+    <string name="exam_delete">Delete exam</string>
+    <string name="exam_delete_title">Delete this exam?</string>
+    <string name="exam_delete_text">The exam, its deadlines, and its accommodations will be deleted from this device. This does not cancel your registration or your request with the exam board.</string>
+    <string name="exam_delete_documents">Also delete the documents linked to this exam</string>
+
+    <!-- Deadline form -->
+    <string name="field_deadline_title">What needs to be done? *</string>
+    <string name="field_due_date">Due date</string>
+    <string name="field_due_date_support">Without a date, no reminder is created.</string>
+    <string name="field_due_time">Due time</string>
+    <string name="field_status">Status</string>
+    <string name="deadline_rejected_note">Saved as denied. Check the official exam notice to see if an appeal is allowed and what the deadline is.</string>
+    <string name="field_reminders">Local reminders (approximate)</string>
+    <string name="reminder_h2_needs_time">“2 hours before” only works when a due time is filled in.</string>
+    <string name="field_source">Source checked</string>
+    <string name="field_source_support">Example: Official exam notice, item 6.2 — checked today.</string>
+    <string name="deadline_save">Save deadline</string>
+    <string name="error_deadline_title">Describe the deadline in a few words.</string>
+    <string name="error_deadline_time">Check the time. Use hh:mm, for example 23:59.</string>
+    <string name="deadline_delete_title">Delete this deadline?</string>
+    <string name="deadline_delete_text">The deadline and its reminders will be deleted from this device. You can undo this right after.</string>
+    <string name="deadline_delete_confirm">Delete</string>
+
+    <!-- Date/time -->
+    <string name="date_pick">Choose date</string>
+    <string name="date_clear">Clear date</string>
+    <string name="date_none">No date</string>
+    <string name="date_format_hint">dd/mm/yyyy</string>
+    <string name="time_pick">Choose time</string>
+    <string name="time_clear">Clear time</string>
+    <string name="time_none">No time</string>
+    <string name="time_format_hint">hh:mm</string>
+    <string name="date_confirm">Confirm</string>
+
+    <!-- Card -->
+    <string name="card_picker_empty">Add an exam first. The card shows the requested and approved accommodations for that exam.</string>
+    <string name="card_picker_intro">Choose the exam for the card:</string>
+    <string name="card_heading">Request for specialized assistance</string>
+    <string name="card_name">Name: %1$s</string>
+    <string name="card_exam">Public exam: %1$s</string>
+    <string name="card_place">Location/room: %1$s</string>
+    <string name="card_approved_title">Approved accommodations</string>
+    <string name="card_requested_title">Requested accommodations, waiting for confirmation</string>
+    <string name="card_bullet">• %1$s</string>
+    <string name="card_empty">No accommodation marked. Go back to the exam and choose what you requested or what was approved.</string>
+    <string name="card_thanks">Thank you.</string>
+    <string name="card_text_smaller">Smaller text</string>
+    <string name="card_text_bigger">Larger text</string>
+    <string name="card_brightness">Increase brightness</string>
+    <string name="card_share_text">Share text</string>
+    <string name="card_share_chooser">Share card</string>
+    <string name="card_share_header">Prova Acessível — request for specialized assistance</string>
+    <string name="card_share_approved">Approved accommodations: %1$s</string>
+    <string name="card_share_requested">Requested accommodations: %1$s</string>
+    <string name="card_share_none">none recorded</string>
+    <string name="card_share_footer">Always check the official approval from the exam board.</string>
+    <string name="card_emergency_contact">Emergency contact: %1$s</string>
+
+    <!-- Profile -->
+    <string name="profile_intro">You can fill in only what you want to show on the card. Nothing leaves this device.</string>
+    <string name="field_display_name">How do you want to appear on the card?</string>
+    <string name="field_card_phrase">Sentence for the exam staff</string>
+    <string name="field_card_phrase_support">If empty, the default card sentence is used.</string>
+    <string name="field_emergency_name">Emergency contact (name)</string>
+    <string name="field_emergency_phone">Emergency contact (phone)</string>
+    <string name="reminders_title">Local reminders</string>
+    <string name="reminders_text">They work without internet. This is an approximate reminder on this device: it may be delayed because of battery saving. Without a reminder, deadlines still appear on the home screen.</string>
+    <string name="reminders_toggle_description">Turn on local reminders</string>
+    <string name="notifications_denied">Notifications are turned off for this app. Deadlines still appear on Home. To turn them on, open the device settings.</string>
+    <string name="notifications_open_settings">Open app settings</string>
+    <string name="profile_save">Save profile</string>
+    <string name="profile_saved">Profile saved on this device.</string>
+    <string name="section_usual_accommodations">Accommodations you usually request</string>
+    <string name="usual_accommodations_text">New exams inherit this list as “requested”. Changing it here does not change exams already created.</string>
+    <string name="accommodation_rename">Rename</string>
+    <string name="accommodation_rename_title">Rename accommodation</string>
+    <plurals name="accommodation_rename_warning">
+        <item quantity="one">This name appears in %1$d exam. Renaming changes the name in that exam too.</item>
+        <item quantity="other">This name appears in %1$d exams. Renaming changes the name in those exams too.</item>
+    </plurals>
+    <string name="accommodation_delete_in_use">This accommodation is in use in an exam and cannot be deleted from the catalog. Remove it from the exam first.</string>
+    <string name="section_about">About and privacy</string>
+    <string name="about_text">Prova Acessível — free software (GPL-3.0-or-later). No account, no cloud, no ads, and no internet permission. The app does not read the official exam notice, does not send documents to the exam board, does not guarantee specialized assistance or additional time, and does not replace the rules in the official exam notice. If you change or lose your phone without a manual export, the data in this app will be deleted.</string>
+
+    <!-- Exam day plan (Milestone 4) -->
+    <string name="title_day_plan">Exam day plan</string>
+    <string name="day_plan_open">Exam day plan</string>
+    <string name="day_plan_intro">Prepare for exam day calmly: what to bring, travel, arrival, and a plan B. Check the official exam notice for what you are allowed to bring. The app has no map or location: the address and route are the ones you enter.</string>
+    <string name="day_plan_progress">%1$d of %2$d items done</string>
+    <string name="day_plan_section_times">Times and travel</string>
+    <string name="day_plan_departure">Time to leave</string>
+    <string name="day_plan_arrival">Target arrival time</string>
+    <string name="day_plan_transport">Route and means of transport</string>
+    <string name="day_plan_transport_support">Pasted address, bus, ride, alternative route.</string>
+    <string name="day_plan_venue">Arrival: where to wait</string>
+    <string name="day_plan_venue_support">Calmest spot, restroom, who to talk to if something goes wrong.</string>
+    <string name="day_plan_sensory">During the exam</string>
+    <string name="day_plan_sensory_support">How to ask the proctor for help, a break if one is allowed, what to do if noise or light bothers you.</string>
+    <string name="day_plan_plan_b">Plan B</string>
+    <string name="day_plan_plan_b_support">Alternative transport, emergency contact, a ready sentence to ask for help.</string>
+    <string name="day_plan_after">After the exam</string>
+    <string name="day_plan_after_support">How it went, what to keep, and the appeal deadline.</string>
+    <string name="day_plan_save">Save plan</string>
+    <string name="day_plan_saved">Plan saved on this device.</string>
+    <string name="day_plan_checklist">Day checklist</string>
+    <string name="day_plan_checklist_intro">Mark what you have already done. Turn off what does not apply to this exam; turned-off items do not count as pending.</string>
+    <string name="day_section_before">Before leaving — items to bring</string>
+    <string name="day_section_travel">Travel</string>
+    <string name="day_section_arrival">Arrival</string>
+    <string name="day_section_during">During the exam</string>
+    <string name="day_section_after">After the exam</string>
+    <string name="day_item_done">Done</string>
+    <string name="day_item_not_done">Not done</string>
+    <string name="day_item_disabled">Turned off for this exam</string>
+    <string name="day_item_disable">Turn off</string>
+    <string name="day_item_enable">Turn on</string>
+    <string name="day_item_delete">Delete item</string>
+    <string name="day_item_new">New checklist item</string>
+    <string name="day_item_section">Section for the new item</string>
+    <string name="day_item_add">Add item</string>
+    <string name="day_plan_reset">Unmark all items</string>
+    <string name="day_plan_share">Share plan as text</string>
+    <string name="day_plan_share_chooser">Share exam day plan</string>
+
+    <!-- Document vault (Milestone 3) -->
+    <string name="title_document_detail">Document</string>
+    <string name="title_document_add">Add document</string>
+    <string name="documents_intro">Keep copies of your medical report, proof of registration, and approval decision on this device, encrypted. Nothing is sent to the internet and the app does not send documents to the exam board.</string>
+    <string name="documents_original_warning">The copy on your phone helps you stay organized. Bring the original document required by the exam board.</string>
+    <string name="documents_loss_warning">Your data stays only on this device. If you change phones or delete the app without exporting, saved exams, deadlines, and documents will be lost.</string>
+    <string name="documents_empty_title">No document saved</string>
+    <string name="documents_empty_text">Keep copies of your medical report, proof of registration, and approval decision on this device. Nothing is sent to the internet.</string>
+    <string name="documents_add">Add document</string>
+    <string name="documents_search">Search by name</string>
+    <string name="documents_search_empty">No document found for this search and filter.</string>
+    <string name="documents_filter_all">All</string>
+    <string name="documents_pick_file">Choose file</string>
+    <string name="documents_pick_hint">PDF, JPEG, or PNG image, up to 25 MB. The file is copied and encrypted on this device; the original outside the app does not change.</string>
+    <string name="document_name">Document name</string>
+    <string name="document_category">Category</string>
+    <string name="document_exam">Linked exam</string>
+    <string name="document_exam_none">No linked exam</string>
+    <string name="document_issued">Issue date (optional)</string>
+    <string name="document_expires">Expiry date (optional)</string>
+    <string name="document_notes">Notes (optional)</string>
+    <string name="document_notes_support">Do not save a password in this app.</string>
+    <string name="document_save_import">Save in vault</string>
+    <string name="document_save_edit">Save details</string>
+    <string name="document_importing">Saving and encrypting…</string>
+    <string name="document_imported">Document saved in the vault on this device.</string>
+    <string name="document_saved">Document details saved.</string>
+    <string name="document_name_required">Enter a name for the document.</string>
+    <string name="document_open">Open document</string>
+    <string name="document_edit_data">Edit details</string>
+    <string name="document_share">Share</string>
+    <string name="document_delete">Delete copy</string>
+    <string name="document_share_title">Share this document?</string>
+    <string name="document_share_text">The file will leave the vault and will be given to the app you choose. Check the recipient before sending.</string>
+    <string name="document_share_confirm">Choose app</string>
+    <string name="document_share_chooser">Share document</string>
+    <string name="document_delete_title">Delete this copy?</string>
+    <string name="document_delete_text">Only the copy saved in this app will be deleted. The original file outside the app will not be changed.</string>
+    <string name="document_delete_confirm">Delete copy</string>
+    <string name="document_deleted">Copy deleted from this device.</string>
+    <string name="document_type_pdf">PDF</string>
+    <string name="document_type_image">Image</string>
+    <string name="document_size_kb">%1$d KB</string>
+    <string name="document_size_mb">%1$s MB</string>
+    <string name="document_imported_at">Saved on %1$s</string>
+    <string name="document_issued_at">Issued on %1$s</string>
+    <string name="document_expires_at">Expiry date: %1$s</string>
+    <string name="document_expired">The expiry date provided passed on %1$s. Check whether the exam board accepts this document or whether you need to get a new one issued.</string>
+    <string name="document_linked_exam">Exam: %1$s</string>
+    <string name="document_preview_image">Image of document %1$s</string>
+    <string name="document_pdf_page">Page %1$d of %2$d of the document</string>
+    <string name="document_pdf_prev">Previous page</string>
+    <string name="document_pdf_next">Next page</string>
+    <string name="document_loading_preview">Opening document…</string>
+    <string name="document_category_laudo">Medical report</string>
+    <string name="document_category_identity">Identity document</string>
+    <string name="document_category_ciptea">CIPTEA/ID card</string>
+    <string name="document_category_registration">Proof of registration</string>
+    <string name="document_category_accommodation_request">Request for specialized assistance</string>
+    <string name="document_category_decision">Approval/denial decision</string>
+    <string name="document_category_exam_location_card">Exam location card</string>
+    <string name="document_category_other">Other</string>
+    <string name="vault_error_unsupported">This file type is not accepted here. Choose a PDF or a JPEG or PNG image.</string>
+    <string name="vault_error_too_large">This file is larger than 25 MB. Choose a smaller copy or split the document.</string>
+    <string name="vault_error_open">This document could not be opened on this device. The copy is still saved; if the problem happens again, import the document again.</string>
+    <string name="vault_error_import">The document could not be saved. No incomplete copy was kept. Try again.</string>
+    <string name="section_documents">Documents for this exam</string>
+    <string name="exam_documents_empty">No document linked to this exam. Link one in the Documents tab when you add or edit a document.</string>
+    <!-- Language -->
+    <string name="section_language">Language</string>
+    <string name="language_text">Choose the app language. The change applies right away and is saved on this device. Text you wrote and names already saved are not translated.</string>
+    <string name="language_system">Follow the device language</string>
+    <string name="language_portuguese">Português (Brasil)</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_french">Français</string>
+
+</resources>

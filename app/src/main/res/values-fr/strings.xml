@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prova Acessível</string>
+    <string name="default_card_phrase">Bonjour, j\'ai demandé une assistance spécialisée pour ce concours. Pouvez-vous m\'indiquer la salle et les aménagements accordés, s\'il vous plaît ?</string>
+    <string name="notification_channel_name">Échéances</string>
+    <string name="notification_channel_description">Rappels locaux des échéances de vos examens. Rien ne quitte l\'appareil.</string>
+    <string name="notification_title">Échéance de l\'examen : %1$s</string>
+    <string name="notification_text">%1$s — %2$s, %3$s. Touchez pour vérifier.</string>
+
+    <!-- Ouverture / base incompatible -->
+    <string name="startup_checking">Ouverture de Prova Acessível…</string>
+    <string name="startup_incompatible_title">Données d\'une ancienne version de test</string>
+    <string name="startup_incompatible_text">Cet appareil contient des données enregistrées par une ancienne version de test de Prova Acessível, dans un format que cette version ne peut pas lire.\n\nRien n\'a encore été supprimé. Pour continuer, il faut supprimer les données de cette application sur cet appareil et recommencer. Les examens, échéances et le profil enregistrés dans la version de test seront perdus.\n\nCela supprime uniquement les données de cette application sur cet appareil. Cela ne supprime ni l\'inscription, ni la demande d\'assistance, ni aucun document hors de l\'application.</string>
+    <string name="startup_failed_title">Impossible d\'ouvrir l\'application</string>
+    <string name="startup_failed_text">Quelque chose a échoué lors de l\'ouverture des données enregistrées sur cet appareil. Rien n\'a encore été supprimé.\n\nVous pouvez réessayer. Si cela échoue toujours, supprimer les données de cette application sur cet appareil et recommencer résout en général le problème. Les examens, échéances et le profil enregistrés ici seront perdus.</string>
+    <string name="startup_retry">Réessayer</string>
+    <string name="startup_erase">Supprimer les données et recommencer</string>
+    <string name="startup_erase_title">Supprimer les données de cette application ?</string>
+    <string name="startup_erase_text">Les examens, échéances, aménagements et le profil enregistrés sur cet appareil seront supprimés. Il n\'y a aucun moyen d\'annuler.</string>
+    <string name="startup_erase_confirm">Tout supprimer</string>
+    <string name="startup_erasing">Suppression…</string>
+    <string name="startup_erase_failed">Impossible de supprimer. Fermez l\'application et réessayez, ou supprimez les données de l\'application dans les paramètres de l\'appareil.</string>
+
+    <!-- Navigation -->
+    <string name="title_home">Prova Acessível</string>
+    <string name="title_exams">Mes examens</string>
+    <string name="title_documents">Documents</string>
+    <string name="title_card">Carte des aménagements</string>
+    <string name="title_profile">Profil et aménagements</string>
+    <string name="title_new_exam">Nouvel examen</string>
+    <string name="title_edit_exam">Modifier l\'examen</string>
+    <string name="title_template_picker">Échéances à suivre</string>
+    <string name="title_exam_detail">Détail de l\'examen</string>
+    <string name="title_new_deadline">Nouvelle échéance</string>
+    <string name="title_edit_deadline">Modifier l\'échéance</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_exams">Examens</string>
+    <string name="nav_documents">Documents</string>
+    <string name="nav_card">Carte</string>
+    <string name="nav_profile">Profil</string>
+    <string name="loading">Chargement…</string>
+    <string name="back">Retour</string>
+    <string name="cancel">Annuler</string>
+    <string name="close">Fermer</string>
+    <string name="delete">Supprimer</string>
+    <string name="remove">Retirer</string>
+    <string name="edit">Modifier</string>
+    <string name="understood">J\'ai compris</string>
+    <string name="undo">Annuler</string>
+
+    <!-- Accueil -->
+    <string name="home_greeting">Bonjour, %1$s</string>
+    <string name="home_intro">Organisez les échéances, le certificat médical, l\'assistance spécialisée et le jour de l\'examen en un seul endroit. L\'application fonctionne sans internet et n\'envoie vos documents à aucun serveur. Elle ne lit pas l\'avis du concours à votre place : vérifiez les dates dans l\'avis et enregistrez-les ici.</string>
+    <string name="home_welcome_title">Avant de commencer</string>
+    <string name="home_welcome_text">Tout reste uniquement sur cet appareil, sans compte et sans cloud. Si vous changez ou perdez votre téléphone sans exportation manuelle, les données de cette application sont supprimées. Vérifiez les échéances et les exigences dans l\'avis du concours : l\'application organise ce que vous enregistrez et ne garantit pas l\'accord de votre demande.</string>
+    <string name="home_no_exams_title">Aucun examen enregistré pour le moment</string>
+    <string name="home_no_exams_text">Enregistrez votre premier examen et notez les échéances de l\'avis du concours. L\'application vous rappellera sur cet appareil, sans internet.</string>
+    <string name="home_first_exam">Enregistrer le premier examen</string>
+    <string name="home_no_deadline_7d">Aucune échéance dans les 7 prochains jours. Vos examens restent enregistrés. Vérifiez l\'avis du concours si une date a changé.</string>
+    <string name="home_next_deadline">Prochaine échéance</string>
+    <string name="home_next_7d">7 prochains jours</string>
+    <string name="home_active_exams">Mes examens actifs</string>
+    <string name="home_new_exam">Nouvel examen</string>
+    <string name="home_open_card">Ouvrir la carte des aménagements</string>
+    <string name="home_profile">Profil et aménagements</string>
+    <string name="exam_done_count">%1$d sur %2$d éléments faits</string>
+    <string name="exam_open">Ouvrir l\'examen</string>
+    <string name="exam_date_label">Examen : %1$s</string>
+    <string name="exam_date_missing">Date de l\'examen non indiquée</string>
+    <string name="home_alert_title">Échéances qui demandent de l\'attention</string>
+    <plurals name="home_alert">
+        <item quantity="one">%1$d échéance dépassée ou se terminant aujourd\'hui. Touchez pour vérifier.</item>
+        <item quantity="other">%1$d échéances dépassées ou se terminant aujourd\'hui. Touchez pour vérifier.</item>
+    </plurals>
+
+    <!-- Échéances / statuts -->
+    <string name="deadline_mark_done">Marquer comme fait</string>
+    <string name="deadline_delete">Supprimer l\'échéance</string>
+    <string name="deadline_deleted">Échéance supprimée.</string>
+    <string name="deadline_no_date">Date non indiquée</string>
+    <string name="deadline_source">Source : %1$s</string>
+    <string name="status_todo">À faire</string>
+    <string name="status_done">Fait</string>
+    <string name="status_waiting">En attente de l\'organisateur</string>
+    <string name="status_rejected">Refusé</string>
+    <string name="derived_overdue">Dépassée</string>
+    <string name="derived_today">Se termine aujourd\'hui</string>
+    <string name="derived_upcoming">Prochaine</string>
+    <string name="derived_no_date">Sans date</string>
+    <string name="derived_done">Fait</string>
+    <string name="derived_waiting">En attente de l\'organisateur</string>
+    <string name="derived_rejected">Refusé — voir le recours</string>
+    <string name="days_today">se termine aujourd\'hui</string>
+    <string name="days_tomorrow">se termine demain</string>
+    <string name="days_in">se termine dans %1$d jours</string>
+    <string name="days_yesterday">s\'est terminée hier</string>
+    <string name="days_ago">s\'est terminée il y a %1$d jours</string>
+    <string name="days_no_date">date non indiquée</string>
+    <string name="offset_d7">7 jours avant</string>
+    <string name="offset_d3">3 jours avant</string>
+    <string name="offset_d1">1 jour avant</string>
+    <string name="offset_day">Le jour même</string>
+    <string name="offset_h2">2 heures avant</string>
+
+    <!-- Liste des examens -->
+    <string name="exams_search_label">Rechercher par organisme, poste ou organisateur</string>
+    <string name="exams_filter_active">Actifs</string>
+    <string name="exams_filter_archived">Archivés</string>
+    <string name="exams_filter_all">Tous</string>
+    <string name="exams_empty_none">Aucun examen enregistré pour le moment.</string>
+    <string name="exams_empty_search">Aucun examen trouvé pour « %1$s ». Vérifiez l\'orthographe ou effacez la recherche.</string>
+    <string name="exams_empty_archived">Aucun examen archivé.</string>
+    <string name="exams_empty_here">Aucun examen ici.</string>
+    <string name="exams_clear_search">Effacer la recherche</string>
+    <string name="exam_board">Organisateur : %1$s</string>
+    <string name="exam_archived">Archivé</string>
+
+    <!-- Documents (espace réservé étape 3) -->
+
+    <!-- Formulaire d'examen -->
+    <string name="exam_form_intro">Vérifiez les dates et les exigences dans l\'avis du concours. L\'application organise ce que vous enregistrez.</string>
+    <string name="field_exam_title">Titre de l\'examen</string>
+    <string name="field_exam_title_support">Vide, il utilise l\'organisme et le poste.</string>
+    <string name="field_organization">Organisme ou concours *</string>
+    <string name="field_role">Poste *</string>
+    <string name="field_board">Organisateur du concours</string>
+    <string name="field_exam_date">Date de l\'examen</string>
+    <string name="field_exam_time">Heure de l\'examen</string>
+    <string name="field_city">Ville</string>
+    <string name="field_venue">Lieu de l\'examen</string>
+    <string name="field_room">Salle/bloc</string>
+    <string name="field_edital_ref">Référence de l\'avis du concours (texte ou lien collé)</string>
+    <string name="field_edital_ref_support">Ceci reste uniquement enregistré ici. L\'application ne télécharge ni ne lit l\'avis du concours.</string>
+    <string name="field_registration">Numéro d\'inscription</string>
+    <string name="field_registration_support">Enregistrez uniquement le numéro d\'inscription, si vous le souhaitez. N\'enregistrez pas de mot de passe dans cette application.</string>
+    <string name="field_pcd_question">Vous concourez comme personne en situation de handicap ?</string>
+    <string name="pcd_yes">Oui</string>
+    <string name="pcd_no">Non</string>
+    <string name="pcd_unspecified">Je préfère ne pas indiquer</string>
+    <string name="field_notes">Notes</string>
+    <string name="exam_save">Enregistrer l\'examen</string>
+    <string name="error_organization">Indiquez l\'organisme ou le concours.</string>
+    <string name="error_role">Indiquez le poste.</string>
+    <string name="error_date">Vérifiez la date. Utilisez un jour, un mois et une année valides (jj/mm/aaaa).</string>
+    <string name="error_time">Vérifiez l\'heure. Utilisez hh:mm, par exemple 08:00.</string>
+    <string name="discard_title">Abandonner les modifications ?</string>
+    <string name="discard_text">Vous avez modifié ce formulaire et ne l\'avez pas encore enregistré. Si vous partez maintenant, les modifications seront perdues.</string>
+    <string name="discard_confirm">Abandonner</string>
+    <string name="discard_keep">Continuer à modifier</string>
+
+    <!-- Modèle d'échéances -->
+    <string name="template_intro">Ce sont des rappels courants. Vérifiez l\'avis de votre concours, désactivez ce qui ne s\'applique pas et remplissez les dates ensuite. L\'application ne lit pas l\'avis du concours automatiquement.</string>
+    <string name="template_use">Utiliser ces échéances</string>
+    <string name="template_none">Commencer sans échéances</string>
+
+    <!-- Détail d'examen -->
+    <string name="exam_place">Lieu : %1$s</string>
+    <string name="exam_room">Salle/bloc : %1$s</string>
+    <string name="exam_archived_note">Cet examen est archivé. Rappels suspendus.</string>
+    <string name="section_deadlines">Échéances</string>
+    <string name="deadlines_empty">Aucune échéance enregistrée. Ajoutez les dates de l\'avis du concours pour recevoir des rappels locaux.</string>
+    <string name="deadline_add">Ajouter une échéance</string>
+    <string name="section_accommodations">Aménagements pour cet examen</string>
+    <string name="accommodations_intro">Demandé n\'est pas la même chose qu\'accordé : marquez comme accordé uniquement lorsque l\'organisateur confirme.</string>
+    <string name="accommodations_empty">Aucun aménagement marqué pour le moment.</string>
+    <string name="accommodation_approved">✓ Accordé</string>
+    <string name="accommodation_requested">○ Demandé, en attente de confirmation</string>
+    <string name="accommodation_back_to_requested">Revenir à demandé</string>
+    <string name="accommodation_mark_approved">Marquer comme accordé</string>
+    <string name="accommodation_other">Autre aménagement</string>
+    <string name="accommodation_add">Ajouter un aménagement</string>
+    <string name="accommodation_add_from_catalog">Ajouter depuis le catalogue</string>
+    <string name="accommodation_catalog_empty">Tous les aménagements du catalogue sont déjà dans cet examen.</string>
+    <string name="card_open">Ouvrir la carte des aménagements</string>
+    <string name="section_exam_notes">Notes de l\'examen</string>
+    <string name="exam_edit">Modifier l\'examen</string>
+    <string name="exam_archive">Archiver l\'examen</string>
+    <string name="exam_restore">Restaurer l\'examen</string>
+    <string name="exam_delete">Supprimer l\'examen</string>
+    <string name="exam_delete_title">Supprimer cet examen ?</string>
+    <string name="exam_delete_text">L\'examen, ses échéances et ses aménagements seront supprimés de cet appareil. Cela n\'annule ni l\'inscription ni la demande auprès de l\'organisateur.</string>
+    <string name="exam_delete_documents">Supprimer aussi les documents liés à cet examen</string>
+
+    <!-- Formulaire d'échéance -->
+    <string name="field_deadline_title">Que faut-il faire ? *</string>
+    <string name="field_due_date">Date limite</string>
+    <string name="field_due_date_support">Sans date, aucun rappel n\'est créé.</string>
+    <string name="field_due_time">Heure limite</string>
+    <string name="field_status">Statut</string>
+    <string name="deadline_rejected_note">Enregistré comme refusé. Vérifiez dans l\'avis du concours si un recours est possible et quelle est son échéance.</string>
+    <string name="field_reminders">Rappels locaux (approximatifs)</string>
+    <string name="reminder_h2_needs_time">« 2 heures avant » fonctionne uniquement avec une heure limite remplie.</string>
+    <string name="field_source">Source vérifiée</string>
+    <string name="field_source_support">Ex. : Avis du concours, point 6.2 — vérifié aujourd\'hui.</string>
+    <string name="deadline_save">Enregistrer l\'échéance</string>
+    <string name="error_deadline_title">Décrivez l\'échéance en quelques mots.</string>
+    <string name="error_deadline_time">Vérifiez l\'heure. Utilisez hh:mm, par exemple 23:59.</string>
+    <string name="deadline_delete_title">Supprimer cette échéance ?</string>
+    <string name="deadline_delete_text">L\'échéance et ses rappels seront supprimés de cet appareil. Vous pouvez annuler juste après.</string>
+    <string name="deadline_delete_confirm">Supprimer</string>
+
+    <!-- Date/heure -->
+    <string name="date_pick">Choisir la date</string>
+    <string name="date_clear">Effacer la date</string>
+    <string name="date_none">Sans date</string>
+    <string name="date_format_hint">jj/mm/aaaa</string>
+    <string name="time_pick">Choisir l\'heure</string>
+    <string name="time_clear">Effacer l\'heure</string>
+    <string name="time_none">Sans heure</string>
+    <string name="time_format_hint">hh:mm</string>
+    <string name="date_confirm">Confirmer</string>
+
+    <!-- Carte -->
+    <string name="card_picker_empty">Enregistrez d\'abord un examen. La carte montre les aménagements demandés et accordés pour cet examen.</string>
+    <string name="card_picker_intro">Choisissez l\'examen de la carte :</string>
+    <string name="card_heading">Demande d\'assistance</string>
+    <string name="card_name">Nom : %1$s</string>
+    <string name="card_exam">Concours : %1$s</string>
+    <string name="card_place">Lieu/salle : %1$s</string>
+    <string name="card_approved_title">Aménagements accordés</string>
+    <string name="card_requested_title">Aménagements demandés, en attente de confirmation</string>
+    <string name="card_bullet">• %1$s</string>
+    <string name="card_empty">Aucun aménagement marqué. Revenez à l\'examen et choisissez ce que vous avez demandé ou ce qui a été accordé.</string>
+    <string name="card_thanks">Merci.</string>
+    <string name="card_text_smaller">Texte plus petit</string>
+    <string name="card_text_bigger">Texte plus grand</string>
+    <string name="card_brightness">Augmenter la luminosité</string>
+    <string name="card_share_text">Partager le texte</string>
+    <string name="card_share_chooser">Partager la carte</string>
+    <string name="card_share_header">Prova Acessível — demande d\'assistance</string>
+    <string name="card_share_approved">Aménagements accordés : %1$s</string>
+    <string name="card_share_requested">Aménagements demandés : %1$s</string>
+    <string name="card_share_none">aucun enregistré</string>
+    <string name="card_share_footer">Vérifiez toujours la décision officielle de l\'organisateur.</string>
+    <string name="card_emergency_contact">Contact d\'urgence : %1$s</string>
+
+    <!-- Profil -->
+    <string name="profile_intro">Vous pouvez remplir uniquement ce que vous voulez montrer sur la carte. Rien ne quitte l\'appareil.</string>
+    <string name="field_display_name">Comment voulez-vous apparaître sur la carte ?</string>
+    <string name="field_card_phrase">Phrase pour l\'équipe de l\'examen</string>
+    <string name="field_card_phrase_support">Vide, elle utilise la phrase par défaut de la carte.</string>
+    <string name="field_emergency_name">Contact d\'urgence (nom)</string>
+    <string name="field_emergency_phone">Contact d\'urgence (téléphone)</string>
+    <string name="reminders_title">Rappels locaux</string>
+    <string name="reminders_text">Ils fonctionnent sans internet. C\'est un rappel approximatif sur cet appareil : il peut être en retard selon l\'économie de batterie. Sans rappel, les échéances apparaissent à l\'accueil.</string>
+    <string name="reminders_toggle_description">Activer les rappels locaux</string>
+    <string name="notifications_denied">Les notifications sont désactivées pour cette application. Les échéances continuent d\'apparaître à l\'Accueil. Pour les activer, ouvrez les paramètres de l\'appareil.</string>
+    <string name="notifications_open_settings">Ouvrir les paramètres de l\'application</string>
+    <string name="profile_save">Enregistrer le profil</string>
+    <string name="profile_saved">Profil enregistré sur cet appareil.</string>
+    <string name="section_usual_accommodations">Aménagements que vous demandez habituellement</string>
+    <string name="usual_accommodations_text">Les nouveaux examens héritent de cette liste comme « demandés ». Modifier ici ne change pas les examens déjà créés.</string>
+    <string name="accommodation_rename">Renommer</string>
+    <string name="accommodation_rename_title">Renommer l\'aménagement</string>
+    <plurals name="accommodation_rename_warning">
+        <item quantity="one">Ce nom apparaît dans %1$d examen. Le renommer change aussi le nom dans cet examen.</item>
+        <item quantity="other">Ce nom apparaît dans %1$d examens. Le renommer change aussi le nom dans ces examens.</item>
+    </plurals>
+    <string name="accommodation_delete_in_use">Cet aménagement est utilisé dans un examen et ne peut pas être supprimé du catalogue. Retirez-le d\'abord de cet examen.</string>
+    <string name="section_about">À propos et confidentialité</string>
+    <string name="about_text">Prova Acessível — logiciel libre (GPL-3.0-or-later). Sans compte, sans cloud, sans publicités et sans autorisation internet. L\'application ne lit pas l\'avis du concours, n\'envoie pas de documents à l\'organisateur, ne garantit ni assistance ni temps supplémentaire et ne remplace pas les règles de l\'avis du concours. Si vous changez ou perdez votre téléphone sans exportation manuelle, les données de cette application sont supprimées.</string>
+
+    <!-- Plan du jour (étape 4) -->
+    <string name="title_day_plan">Plan du jour de l\'examen</string>
+    <string name="day_plan_open">Plan du jour de l\'examen</string>
+    <string name="day_plan_intro">Préparez le jour de l\'examen calmement : quoi apporter, trajet, arrivée et plan B. Vérifiez dans l\'avis du concours ce qu\'il est permis d\'apporter. L\'application n\'a ni carte ni localisation : l\'adresse et l\'itinéraire sont ceux que vous enregistrez.</string>
+    <string name="day_plan_progress">%1$d sur %2$d éléments faits</string>
+    <string name="day_plan_section_times">Horaires et trajet</string>
+    <string name="day_plan_departure">Heure de départ</string>
+    <string name="day_plan_arrival">Heure d\'arrivée visée</string>
+    <string name="day_plan_transport">Trajet et moyen de transport</string>
+    <string name="day_plan_transport_support">Adresse collée, bus, covoiturage, itinéraire alternatif.</string>
+    <string name="day_plan_venue">Arrivée : où attendre</string>
+    <string name="day_plan_venue_support">Endroit plus calme, toilettes, à qui parler si quelque chose ne va pas.</string>
+    <string name="day_plan_sensory">Pendant l\'examen</string>
+    <string name="day_plan_sensory_support">Comment demander de l\'aide au surveillant, pause si elle est prévue, quoi faire si le bruit ou la lumière gêne.</string>
+    <string name="day_plan_plan_b">Plan B</string>
+    <string name="day_plan_plan_b_support">Transport alternatif, contact d\'urgence, phrase prête pour demander de l\'aide.</string>
+    <string name="day_plan_after">Après l\'examen</string>
+    <string name="day_plan_after_support">Comment cela s\'est passé, quoi garder et échéance du recours.</string>
+    <string name="day_plan_save">Enregistrer le plan</string>
+    <string name="day_plan_saved">Plan enregistré sur cet appareil.</string>
+    <string name="day_plan_checklist">Liste du jour</string>
+    <string name="day_plan_checklist_intro">Marquez ce que vous avez déjà fait. Désactivez ce qui ne s\'applique pas à cet examen ; désactivé ne compte pas comme en attente.</string>
+    <string name="day_section_before">Avant de partir — éléments à apporter</string>
+    <string name="day_section_travel">Trajet</string>
+    <string name="day_section_arrival">Arrivée</string>
+    <string name="day_section_during">Pendant l\'examen</string>
+    <string name="day_section_after">Après l\'examen</string>
+    <string name="day_item_done">Fait</string>
+    <string name="day_item_not_done">Non fait</string>
+    <string name="day_item_disabled">Désactivé pour cet examen</string>
+    <string name="day_item_disable">Désactiver</string>
+    <string name="day_item_enable">Activer</string>
+    <string name="day_item_delete">Supprimer l\'élément</string>
+    <string name="day_item_new">Nouvel élément de la liste</string>
+    <string name="day_item_section">Section du nouvel élément</string>
+    <string name="day_item_add">Ajouter un élément</string>
+    <string name="day_plan_reset">Décocher tous les éléments</string>
+    <string name="day_plan_share">Partager le plan en texte</string>
+    <string name="day_plan_share_chooser">Partager le plan du jour</string>
+
+    <!-- Coffre de documents (étape 3) -->
+    <string name="title_document_detail">Document</string>
+    <string name="title_document_add">Ajouter un document</string>
+    <string name="documents_intro">Gardez des copies du certificat médical, du justificatif d\'inscription et de la décision d\'accord sur cet appareil, chiffrées. Rien n\'est envoyé sur internet et l\'application n\'envoie pas de documents à l\'organisateur.</string>
+    <string name="documents_original_warning">La copie sur le téléphone aide à s\'organiser. Apportez le document original exigé par l\'organisateur.</string>
+    <string name="documents_loss_warning">Vos données restent uniquement sur cet appareil. Si vous changez de téléphone ou supprimez l\'application sans exporter, les examens, échéances et documents enregistrés seront perdus.</string>
+    <string name="documents_empty_title">Aucun document enregistré</string>
+    <string name="documents_empty_text">Gardez des copies du certificat médical, du justificatif d\'inscription et de la décision d\'accord sur cet appareil. Rien n\'est envoyé sur internet.</string>
+    <string name="documents_add">Ajouter un document</string>
+    <string name="documents_search">Rechercher par nom</string>
+    <string name="documents_search_empty">Aucun document trouvé pour cette recherche et ce filtre.</string>
+    <string name="documents_filter_all">Tous</string>
+    <string name="documents_pick_file">Choisir un fichier</string>
+    <string name="documents_pick_hint">PDF, image JPEG ou PNG, jusqu\'à 25 Mo. Le fichier est copié et chiffré sur cet appareil ; l\'original hors de l\'application ne change pas.</string>
+    <string name="document_name">Nom du document</string>
+    <string name="document_category">Catégorie</string>
+    <string name="document_exam">Examen lié</string>
+    <string name="document_exam_none">Aucun examen lié</string>
+    <string name="document_issued">Date d\'émission (facultatif)</string>
+    <string name="document_expires">Validité (facultatif)</string>
+    <string name="document_notes">Notes (facultatif)</string>
+    <string name="document_notes_support">N\'enregistrez pas de mot de passe dans cette application.</string>
+    <string name="document_save_import">Garder dans le coffre</string>
+    <string name="document_save_edit">Enregistrer les données</string>
+    <string name="document_importing">Enregistrement et chiffrement…</string>
+    <string name="document_imported">Document gardé dans le coffre de cet appareil.</string>
+    <string name="document_saved">Données du document enregistrées.</string>
+    <string name="document_name_required">Indiquez un nom pour le document.</string>
+    <string name="document_open">Ouvrir le document</string>
+    <string name="document_edit_data">Modifier les données</string>
+    <string name="document_share">Partager</string>
+    <string name="document_delete">Supprimer la copie</string>
+    <string name="document_share_title">Partager ce document ?</string>
+    <string name="document_share_text">Le fichier sortira du coffre et sera remis à l\'application que vous choisirez. Vérifiez le destinataire avant d\'envoyer.</string>
+    <string name="document_share_confirm">Choisir l\'application</string>
+    <string name="document_share_chooser">Partager le document</string>
+    <string name="document_delete_title">Supprimer cette copie ?</string>
+    <string name="document_delete_text">Seule la copie gardée dans cette application sera supprimée. Le fichier original hors de l\'application ne sera pas modifié.</string>
+    <string name="document_delete_confirm">Supprimer la copie</string>
+    <string name="document_deleted">Copie supprimée de cet appareil.</string>
+    <string name="document_type_pdf">PDF</string>
+    <string name="document_type_image">Image</string>
+    <string name="document_size_kb">%1$d ko</string>
+    <string name="document_size_mb">%1$s Mo</string>
+    <string name="document_imported_at">Gardé le %1$s</string>
+    <string name="document_issued_at">Émis le %1$s</string>
+    <string name="document_expires_at">Validité : %1$s</string>
+    <string name="document_expired">Validité indiquée expirée le %1$s. Vérifiez si l\'organisateur accepte ce document ou s\'il faut en émettre un autre.</string>
+    <string name="document_linked_exam">Examen : %1$s</string>
+    <string name="document_preview_image">Image du document %1$s</string>
+    <string name="document_pdf_page">Page %1$d sur %2$d du document</string>
+    <string name="document_pdf_prev">Page précédente</string>
+    <string name="document_pdf_next">Page suivante</string>
+    <string name="document_loading_preview">Ouverture du document…</string>
+    <string name="document_category_laudo">Certificat médical</string>
+    <string name="document_category_identity">Pièce d\'identité</string>
+    <string name="document_category_ciptea">CIPTEA/carte</string>
+    <string name="document_category_registration">Justificatif d\'inscription</string>
+    <string name="document_category_accommodation_request">Demande d\'assistance</string>
+    <string name="document_category_decision">Accord/refus</string>
+    <string name="document_category_exam_location_card">Carte du lieu d\'examen</string>
+    <string name="document_category_other">Autre</string>
+    <string name="vault_error_unsupported">Ce type de fichier n\'est pas accepté ici. Choisissez un PDF ou une image JPEG ou PNG.</string>
+    <string name="vault_error_too_large">Ce fichier fait plus de 25 Mo. Choisissez une copie plus petite ou divisez le document.</string>
+    <string name="vault_error_open">Impossible d\'ouvrir ce document sur cet appareil. La copie reste gardée ; si le problème se répète, importez le document à nouveau.</string>
+    <string name="vault_error_import">Impossible de garder le document. Aucune copie incomplète n\'a été conservée. Réessayez.</string>
+    <string name="section_documents">Documents de cet examen</string>
+    <string name="exam_documents_empty">Aucun document lié à cet examen. Liez-en un dans l\'onglet Documents, en ajoutant ou en modifiant un document.</string>
+    <!-- Langue -->
+    <string name="section_language">Langue</string>
+    <string name="language_text">Choisissez la langue de l\'application. Le changement prend effet immédiatement et reste enregistré sur cet appareil. Les textes que vous avez écrits et les noms déjà enregistrés ne sont pas traduits.</string>
+    <string name="language_system">Suivre la langue de l\'appareil</string>
+    <string name="language_portuguese">Português (Brasil)</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_french">Français</string>
+
+</resources>
