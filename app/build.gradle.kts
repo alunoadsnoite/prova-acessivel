@@ -15,10 +15,27 @@ android {
         minSdk = 26
         targetSdk = 35
         // versionCode = major*10000 + minor*100 + patch (F-Droid).
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 200
+        versionName = "0.2.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
+    }
+
+    signingConfigs {
+        // Chave debug persistente do ambiente de build (fora do repo): sem ela,
+        // cada ambiente gera uma chave nova e o Android recusa instalar o APK
+        // de teste por cima do anterior ("App não instalado"). Em outras
+        // máquinas o arquivo não existe e vale a chave debug padrão.
+        getByName("debug") {
+            val persistentDebugKey =
+                file("../../android-tooling/prova-acessivel-debug.keystore")
+            if (persistentDebugKey.exists()) {
+                storeFile = persistentDebugKey
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
+        }
     }
 
     buildTypes {
