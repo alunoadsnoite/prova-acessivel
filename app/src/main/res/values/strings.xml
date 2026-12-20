@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prova Acessível</string>
+    <string name="default_card_phrase">Olá, eu solicitei atendimento especializado neste concurso. Pode me orientar sobre a sala e as acomodações deferidas, por favor?</string>
+    <string name="notification_channel_name">Lembretes de prazo</string>
+    <string name="notification_channel_description">Lembretes locais dos prazos das suas provas. Nada sai do aparelho.</string>
+</resources>
