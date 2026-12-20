@@ -14,6 +14,8 @@ import io.github.alunoadsnoite.provaacessivel.data.repository.AccommodationRepos
 import io.github.alunoadsnoite.provaacessivel.data.repository.AccommodationRepositoryImpl
 import io.github.alunoadsnoite.provaacessivel.data.repository.DeadlineRepository
 import io.github.alunoadsnoite.provaacessivel.data.repository.DeadlineRepositoryImpl
+import io.github.alunoadsnoite.provaacessivel.data.repository.DayPlanRepository
+import io.github.alunoadsnoite.provaacessivel.data.repository.DayPlanRepositoryImpl
 import io.github.alunoadsnoite.provaacessivel.data.repository.ExamRepository
 import io.github.alunoadsnoite.provaacessivel.data.repository.ExamRepositoryImpl
 import io.github.alunoadsnoite.provaacessivel.data.repository.ProfileRepository
@@ -69,6 +71,9 @@ class AppContainer(context: Context) {
 
     val accommodationRepository: AccommodationRepository =
         AccommodationRepositoryImpl(database, clock)
+
+    val dayPlanRepository: DayPlanRepository =
+        DayPlanRepositoryImpl(database, clock)
 
     private val _startupState = MutableStateFlow<StartupState>(StartupState.Checking)
     val startupState: StateFlow<StartupState> = _startupState.asStateFlow()

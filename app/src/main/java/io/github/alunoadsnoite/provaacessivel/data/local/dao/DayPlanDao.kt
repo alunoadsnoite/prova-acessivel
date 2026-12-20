@@ -25,6 +25,24 @@ interface DayPlanDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertItem(item: DayChecklistItemEntity)
 
+    @Insert
+    suspend fun insertItems(items: List<DayChecklistItemEntity>)
+
+    @Query("SELECT COUNT(*) FROM day_checklist_items WHERE examId = :examId")
+    suspend fun countItems(examId: Long): Int
+
+    @Query(
+        """SELECT COALESCE(MAX(sortOrder), -1) FROM day_checklist_items
+           WHERE examId = :examId AND section = :section"""
+    )
+    suspend fun maxSortOrder(
+        examId: Long,
+        section: io.github.alunoadsnoite.provaacessivel.domain.model.DaySection
+    ): Int
+
+    @Query("UPDATE day_checklist_items SET done = 0 WHERE examId = :examId")
+    suspend fun resetDone(examId: Long)
+
     @Query("DELETE FROM day_checklist_items WHERE id = :id")
     suspend fun deleteItem(id: Long)
 }
