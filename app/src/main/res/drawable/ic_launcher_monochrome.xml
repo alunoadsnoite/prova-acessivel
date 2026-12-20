@@ -2,9 +2,16 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#FFFFFF"
-        android:pathData="M38,18 h14 a20,20 0 0 1 0,40 h-14 z M38,18 v72 h14 v-32" />
+    <!-- Letras PA (Prova Acessível) + infinito, padrão da família TEA. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="9"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M27,72 L27,22 L42,22 a14,14 0 0 1 0,28 L27,50" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="9"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M58,72 L72,22 L86,72 M63,55 L81,55" />
     <path android:strokeColor="#FFFFFF" android:strokeWidth="6"
         android:strokeLineCap="round" android:fillColor="#00000000"
-        android:pathData="M30,90 C30,82 40,80 47,86 C54,92 64,98 64,90 C64,82 54,80 47,86 C40,92 30,98 30,90 Z" />
+        android:pathData="M20,90 C20,82 40,80 54,86 C68,92 88,98 88,90 C88,82 68,80 54,86 C40,92 20,98 20,90 Z" />
 </vector>
