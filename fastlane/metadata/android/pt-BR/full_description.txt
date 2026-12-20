@@ -1,1 +1,13 @@
-App offline para concurseiros PcD e autistas organizarem prazos do edital, laudo, atendimento especializado, tempo adicional e o cartão de acomodações para a equipe de aplicação. Sem conta, sem nuvem e sem permissão de internet: tudo fica no aparelho. O app não lê o edital automaticamente e não envia documentos à banca.
+O Prova Acessível é um aplicativo Android offline e de código aberto para pessoas PcD e autistas que prestam concursos públicos organizarem as provas, os prazos do edital e os pedidos de atendimento especializado e tempo adicional em um só lugar.
+
+Com ele, você cadastra cada prova (órgão, cargo, banca, data, local, sala e número de inscrição), copia do edital as datas que valem para você a partir de um modelo de 15 prazos típicos (laudo, atendimento especializado, tempo adicional, recursos e outros) e acompanha o que está vencido, o que vence hoje e o que vem depois. Lembretes locais avisam antes de cada prazo, mesmo sem internet, e um aviso na tela inicial mostra os prazos vencidos e os de hoje mesmo se a notificação estiver desligada.
+
+As acomodações de cada prova separam claramente o que foi solicitado do que foi deferido: uma acomodação solicitada nunca aparece como deferida. No dia da prova, o cartão de acomodações em tela cheia, com texto ajustável e tela acesa, mostra as acomodações deferidas para a equipe de aplicação e pode ser compartilhado somente como texto, quando você tocar em compartilhar.
+
+Privacidade: sem conta, sem login, sem nuvem, sem anúncios, sem rastreadores e sem permissão de internet. Tudo fica somente no seu aparelho, e o backup automático do Android está desligado para este aplicativo. As únicas permissões são notificações (opcional, só ao ativar os lembretes), vibração, acordar o aparelho para entregar o lembrete e reagendar os lembretes após reiniciar.
+
+Acessibilidade: compatível com TalkBack, alvos de toque de 48dp ou mais, contraste WCAG AA, status sempre com ícone e texto (nunca só por cor), suporte a texto grande e linguagem direta e literal em português brasileiro.
+
+Importante, dito de forma direta: o aplicativo não lê o edital por você, não envia documentos à banca e não garante deferimento de atendimento ou tempo adicional. Confira as datas no edital oficial, envie laudo e pedidos pelos canais oficiais do concurso e lembre que quem decide é a banca, conforme o edital.
+
+Em desenvolvimento: cofre de documentos cifrados no aparelho, plano do dia da prova e publicação no F-Droid. Software livre sob a licença GPL-3.0-or-later.
