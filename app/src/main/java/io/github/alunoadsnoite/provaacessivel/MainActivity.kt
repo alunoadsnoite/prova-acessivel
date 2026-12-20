@@ -1,26 +1,47 @@
 package io.github.alunoadsnoite.provaacessivel
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.room.Room
-import io.github.alunoadsnoite.provaacessivel.data.AppDatabase
+import androidx.compose.runtime.mutableStateOf
+import io.github.alunoadsnoite.provaacessivel.ui.DeepLink
 import io.github.alunoadsnoite.provaacessivel.ui.ProvaAcessivelApp
-import io.github.alunoadsnoite.provaacessivel.ui.ProvaAcessivelTheme
+import io.github.alunoadsnoite.provaacessivel.ui.theme.ProvaAcessivelTheme
 
 class MainActivity : ComponentActivity() {
 
-    private val db: AppDatabase by lazy {
-        Room.databaseBuilder(applicationContext, AppDatabase::class.java, "prova-acessivel.db")
-            .build()
-    }
+    private val deepLinkState = mutableStateOf<DeepLink?>(null)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        deepLinkState.value = deepLinkFrom(intent)
+        val container = (application as ProvaAcessivelApplication).container
         setContent {
             ProvaAcessivelTheme {
-                ProvaAcessivelApp(db)
+                ProvaAcessivelApp(container = container, deepLink = deepLinkState.value)
             }
         }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        deepLinkState.value = deepLinkFrom(intent)
+    }
+
+    private fun deepLinkFrom(intent: Intent?): DeepLink? {
+        val examId = intent?.getLongExtra(EXTRA_EXAM_ID, -1L) ?: -1L
+        if (examId < 0) return null
+        val deadlineId = intent?.getLongExtra(EXTRA_DEADLINE_ID, -1L) ?: -1L
+        return DeepLink(
+            examId = examId,
+            deadlineId = if (deadlineId >= 0) deadlineId else null
+        )
+    }
+
+    companion object {
+        const val EXTRA_EXAM_ID = "exam_id"
+        const val EXTRA_DEADLINE_ID = "deadline_id"
     }
 }
