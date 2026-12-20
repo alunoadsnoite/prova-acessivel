@@ -35,7 +35,9 @@ interface ExamRepository {
 class ExamRepositoryImpl(
     private val db: AppDatabase,
     private val scheduler: ReminderScheduler,
-    private val clock: Clock
+    private val clock: Clock,
+    /** Apaga os `.enc` do cofre quando a pessoa escolhe excluir também. */
+    private val deleteDocumentFiles: suspend (List<String>) -> Unit = {}
 ) : ExamRepository {
 
     override fun observeActive(): Flow<List<ExamEntity>> = db.examDao().observeActive()
@@ -128,6 +130,7 @@ class ExamRepositoryImpl(
         }
         db.examDao().delete(id)
         documentIds.forEach { db.documentDao().delete(it) }
+        deleteDocumentFiles(documentIds)
         scheduler.reconcileAll()
     }
 

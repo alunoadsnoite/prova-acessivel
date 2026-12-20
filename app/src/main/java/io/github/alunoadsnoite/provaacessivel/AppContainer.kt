@@ -16,6 +16,10 @@ import io.github.alunoadsnoite.provaacessivel.data.repository.DeadlineRepository
 import io.github.alunoadsnoite.provaacessivel.data.repository.DeadlineRepositoryImpl
 import io.github.alunoadsnoite.provaacessivel.data.repository.DayPlanRepository
 import io.github.alunoadsnoite.provaacessivel.data.repository.DayPlanRepositoryImpl
+import io.github.alunoadsnoite.provaacessivel.data.repository.DocumentRepository
+import io.github.alunoadsnoite.provaacessivel.data.repository.DocumentRepositoryImpl
+import io.github.alunoadsnoite.provaacessivel.data.vault.AndroidKeystoreVaultKeyProvider
+import io.github.alunoadsnoite.provaacessivel.data.vault.VaultCrypto
 import io.github.alunoadsnoite.provaacessivel.data.repository.ExamRepository
 import io.github.alunoadsnoite.provaacessivel.data.repository.ExamRepositoryImpl
 import io.github.alunoadsnoite.provaacessivel.data.repository.ProfileRepository
@@ -60,8 +64,22 @@ class AppContainer(context: Context) {
     val reminderScheduler: ReminderScheduler =
         ReminderReconciler(appContext, database, preferences, clock)
 
-    val examRepository: ExamRepository =
-        ExamRepositoryImpl(database, reminderScheduler, clock)
+    private val vaultKeyProvider = AndroidKeystoreVaultKeyProvider()
+
+    val documentRepository: DocumentRepository = DocumentRepositoryImpl(
+        context = appContext,
+        db = database,
+        crypto = VaultCrypto(vaultKeyProvider),
+        deleteKey = { vaultKeyProvider.deleteKey() },
+        clock = clock
+    )
+
+    val examRepository: ExamRepository = ExamRepositoryImpl(
+        database,
+        reminderScheduler,
+        clock,
+        deleteDocumentFiles = { ids -> documentRepository.deleteFiles(ids) }
+    )
 
     val deadlineRepository: DeadlineRepository =
         DeadlineRepositoryImpl(database, reminderScheduler, clock)
@@ -95,6 +113,15 @@ class AppContainer(context: Context) {
                 return
             }
             profileRepository.ensureProfileAndSeed()
+            // Temporários do cofre com mais de 24h e órfãos (D2). Falha aqui
+            // não pode impedir a abertura: a próxima abertura tenta de novo.
+            try {
+                documentRepository.cleanupExpired()
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                // segue para Ready
+            }
             reminderScheduler.reconcileAll()
             _startupState.value = StartupState.Ready
         } catch (e: CancellationException) {
@@ -121,6 +148,8 @@ class AppContainer(context: Context) {
                 database.close()
                 appContext.deleteDatabase(DATABASE_NAME)
             }
+            // Cofre, temporários e a chave do Keystore vão junto (D2/D8).
+            documentRepository.eraseVault()
             preferences.clearAll()
             initialize()
             _startupState.value == StartupState.Ready
