@@ -6,8 +6,8 @@ edital e os pedidos de atendimento especializado e tempo adicional — sem conta
 sem nuvem, sem anúncios e **sem permissão de internet**. Tudo o que você
 registra fica somente no seu aparelho.
 
-> **Estado do projeto:** versão de desenvolvimento, Marcos 1, 2, 3 e 4 do plano
-> concluídos (provas, prazos, lembretes, cofre de documentos e plano do dia). O aplicativo ainda **não está na Play
+> **Estado do projeto:** versão de desenvolvimento, Marcos 1 a 5 do plano
+> concluídos e aprovados em aparelho (provas, prazos, lembretes, cofre de documentos, plano do dia, onboarding e ajuda). O aplicativo ainda **não está na Play
 > Store nem no F-Droid**; por enquanto, a instalação é manual, a partir do código
 > ou de um APK de depuração (veja [Como compilar e testar](#como-compilar-e-testar)).
 
